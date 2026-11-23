@@ -1,6 +1,6 @@
 {
-    "version": "5debfb0",
-    "last_updated": "2026-11-08T05:00:00.534498Z",
+    "version": "cbc780d",
+    "last_updated": "2026-11-23T10:30:07.923749Z",
     "characters": {
         "Pulcinella": {
             "name": "Pulcinella",
@@ -168,7 +168,7 @@
                     "release_date": null,
                     "photo": {
                         "wiki": "Noy Icon.png",
-                        "ts": "20260814233047"
+                        "ts": "20261123013034"
                     },
                     "full_photo": [
                         {
@@ -179,7 +179,7 @@
             ],
             "photo": {
                 "wiki": "Noy Icon.png",
-                "ts": "20260814233047"
+                "ts": "20261123013034"
             },
             "full_photo": [
                 {
@@ -199,7 +199,7 @@
             "weapon": "Claymore",
             "region": "Snezhnaya",
             "gender": "Female",
-            "birthday": null,
+            "birthday": "04-09",
             "release_version": "7.3",
             "release_date": null,
             "forms": [
@@ -243,7 +243,7 @@
             "weapon": "Bow",
             "region": "Snezhnaya",
             "gender": "Female",
-            "birthday": null,
+            "birthday": "12-22",
             "release_version": "7.3",
             "release_date": null,
             "forms": [
