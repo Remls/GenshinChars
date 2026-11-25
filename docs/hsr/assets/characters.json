@@ -1,24 +1,24 @@
 {
-    "version": "70a0e25",
-    "last_updated": "2026-11-14T11:34:27.132399Z",
+    "version": "21ae55a",
+    "last_updated": "2026-11-25T04:04:47.212644Z",
     "characters": {
-        "Xuanquan": {
-            "name": "Xuanquan",
+        "Castorice SP": {
+            "name": "Castorice SP",
             "display_name": null,
             "rarity": "5",
             "forms": [
                 {
                     "path": null,
                     "combat_type": null,
-                    "release_version": null,
+                    "release_version": "5.6",
                     "release_date": null,
                     "photo": null,
                     "full_photo": []
                 }
             ],
             "gender": "Female",
-            "world": "Xianzhou Alliance",
-            "release_version": null,
+            "world": "Amphoreus",
+            "release_version": "5.6",
             "release_date": null,
             "is_released": false,
             "photo": null,
@@ -32,7 +32,7 @@
                 {
                     "path": null,
                     "combat_type": null,
-                    "release_version": null,
+                    "release_version": "5.5",
                     "release_date": null,
                     "photo": null,
                     "full_photo": []
@@ -40,7 +40,51 @@
             ],
             "gender": "Male",
             "world": null,
-            "release_version": null,
+            "release_version": "5.5",
+            "release_date": null,
+            "is_released": false,
+            "photo": null,
+            "full_photo": []
+        },
+        "March 7th SP2": {
+            "name": "March 7th SP2",
+            "display_name": null,
+            "rarity": "5",
+            "forms": [
+                {
+                    "path": null,
+                    "combat_type": null,
+                    "release_version": "5.4",
+                    "release_date": null,
+                    "photo": null,
+                    "full_photo": []
+                }
+            ],
+            "gender": "Female",
+            "world": "Astral Express",
+            "release_version": "5.4",
+            "release_date": null,
+            "is_released": false,
+            "photo": null,
+            "full_photo": []
+        },
+        "Xuanquan": {
+            "name": "Xuanquan",
+            "display_name": null,
+            "rarity": "5",
+            "forms": [
+                {
+                    "path": null,
+                    "combat_type": null,
+                    "release_version": "5.3",
+                    "release_date": null,
+                    "photo": null,
+                    "full_photo": []
+                }
+            ],
+            "gender": "Female",
+            "world": "Xianzhou Alliance",
+            "release_version": "5.3",
             "release_date": null,
             "is_released": false,
             "photo": null,
@@ -112,8 +156,8 @@
             "photo": null,
             "full_photo": []
         },
-        "Polka Kakamond": {
-            "name": "Polka Kakamond",
+        "Berta III": {
+            "name": "Berta III",
             "display_name": null,
             "rarity": "5",
             "forms": [
@@ -156,8 +200,8 @@
             "photo": null,
             "full_photo": []
         },
-        "Firefly SP": {
-            "name": "Firefly SP",
+        "Firefly • Afterflare": {
+            "name": "Firefly • Afterflare",
             "display_name": null,
             "rarity": "5",
             "forms": [
@@ -3973,6 +4017,24 @@
             "display_version_number": "v5.3",
             "version_name": null,
             "release_date": "2027-06-09"
+        },
+        "5.4": {
+            "version_number": "5.4",
+            "display_version_number": "v5.4",
+            "version_name": null,
+            "release_date": "2027-07-21"
+        },
+        "5.5": {
+            "version_number": "5.5",
+            "display_version_number": "v5.5",
+            "version_name": null,
+            "release_date": "2027-09-01"
+        },
+        "5.6": {
+            "version_number": "5.6",
+            "display_version_number": "v5.6",
+            "version_name": null,
+            "release_date": "2027-10-13"
         }
     }
 }

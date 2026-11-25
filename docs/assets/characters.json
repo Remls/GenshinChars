@@ -1,6 +1,6 @@
 {
-    "version": "cbc780d",
-    "last_updated": "2026-11-23T10:30:07.923749Z",
+    "version": "21ae55a",
+    "last_updated": "2026-11-25T04:04:40.807210Z",
     "characters": {
         "Pulcinella": {
             "name": "Pulcinella",
@@ -150,7 +150,7 @@
             "name": "Noy",
             "display_name": null,
             "rarity": null,
-            "element": "Dendro",
+            "element": null,
             "arkhe": null,
             "weapon": "Sword",
             "region": "Snezhnaya",
@@ -160,7 +160,7 @@
             "release_date": null,
             "forms": [
                 {
-                    "element": "Dendro",
+                    "element": null,
                     "weapon": "Sword",
                     "arkhe": null,
                     "display_name": null,
@@ -186,6 +186,36 @@
                     "local": "noy.png"
                 }
             ],
+            "is_released": false,
+            "is_outdated": false,
+            "notes": null
+        },
+        "Yunyan": {
+            "name": "Yunyan",
+            "display_name": null,
+            "rarity": "5",
+            "element": null,
+            "arkhe": null,
+            "weapon": null,
+            "region": "Liyue",
+            "gender": "Female",
+            "birthday": null,
+            "release_version": "7.4",
+            "release_date": null,
+            "forms": [
+                {
+                    "element": null,
+                    "weapon": null,
+                    "arkhe": null,
+                    "display_name": null,
+                    "release_version": "7.4",
+                    "release_date": null,
+                    "photo": null,
+                    "full_photo": []
+                }
+            ],
+            "photo": null,
+            "full_photo": null,
             "is_released": false,
             "is_outdated": false,
             "notes": null
