@@ -2,7 +2,7 @@ from bs4 import BeautifulSoup
 from bs4.formatter import HTMLFormatter
 import re
 
-THUMBNAIL_IMAGE = "https://static.wikia.nocookie.net/gensin-impact/images/7/71/Splashscreen_Hour_of_Ruin.png"
+THUMBNAIL_IMAGE = "https://static.wikia.nocookie.net/gensin-impact/images/6/6b/Splashscreen_The_World_She_Loves.png/revision/latest?cb=20261204125357"
 
 
 def read_template_file():
