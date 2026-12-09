@@ -1,6 +1,6 @@
 {
-    "version": "8101839",
-    "last_updated": "2026-12-07T12:58:44.395250Z",
+    "version": "174cdaf",
+    "last_updated": "2026-12-09T03:51:11.383050Z",
     "characters": {
         "Castorice SP": {
             "name": "Castorice SP",
@@ -184,8 +184,8 @@
             "rarity": "5",
             "forms": [
                 {
-                    "path": null,
-                    "combat_type": null,
+                    "path": "Harmony",
+                    "combat_type": "Physical",
                     "release_version": "5.0",
                     "release_date": null,
                     "photo": null,
@@ -3034,7 +3034,7 @@
                     "path": "Finality",
                     "combat_type": "Imaginary",
                     "display_name": "Trailblazer (Finality)",
-                    "release_version": null,
+                    "release_version": "5.0",
                     "release_date": null,
                     "photo": {
                         "wiki": "Character Trailblazer (Destruction) Icon.png",
