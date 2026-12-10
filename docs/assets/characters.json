@@ -1,6 +1,6 @@
 {
-    "version": "a85200c",
-    "last_updated": "2026-12-02T04:03:11.555316Z",
+    "version": "d067d83",
+    "last_updated": "2026-12-10T18:37:27.431038Z",
     "characters": {
         "Pulcinella": {
             "name": "Pulcinella",
@@ -231,7 +231,7 @@
             "gender": "Female",
             "birthday": "04-09",
             "release_version": "7.3",
-            "release_date": null,
+            "release_date": "2026-12-16",
             "forms": [
                 {
                     "element": "Electro",
@@ -239,7 +239,7 @@
                     "arkhe": null,
                     "display_name": null,
                     "release_version": "7.3",
-                    "release_date": null,
+                    "release_date": "2026-12-16",
                     "photo": {
                         "wiki": "Danica Icon.png",
                         "ts": "20260923060858"
@@ -275,7 +275,7 @@
             "gender": "Female",
             "birthday": "12-22",
             "release_version": "7.3",
-            "release_date": null,
+            "release_date": "2026-12-16",
             "forms": [
                 {
                     "element": "Cryo",
@@ -283,7 +283,7 @@
                     "arkhe": null,
                     "display_name": null,
                     "release_version": "7.3",
-                    "release_date": null,
+                    "release_date": "2026-12-16",
                     "photo": {
                         "wiki": "Anastasya Icon.png",
                         "ts": "20260923062337"
