@@ -1,6 +1,6 @@
 {
-    "version": "174cdaf",
-    "last_updated": "2026-12-09T03:51:11.383050Z",
+    "version": "517e125",
+    "last_updated": "2026-12-12T19:45:31.776984Z",
     "characters": {
         "Castorice SP": {
             "name": "Castorice SP",
@@ -210,8 +210,16 @@
                     "combat_type": "Fire",
                     "release_version": "5.0",
                     "release_date": null,
-                    "photo": null,
-                    "full_photo": []
+                    "photo": {
+                        "wiki": "Character Firefly • Afterflare Icon.png",
+                        "ts": "20261212133848"
+                    },
+                    "full_photo": [
+                        {
+                            "wiki": "Character Firefly • Afterflare Splash Art.png",
+                            "ts": "20261212134006"
+                        }
+                    ]
                 }
             ],
             "gender": "Female",
@@ -219,8 +227,16 @@
             "release_version": "5.0",
             "release_date": null,
             "is_released": false,
-            "photo": null,
-            "full_photo": []
+            "photo": {
+                "wiki": "Character Firefly • Afterflare Icon.png",
+                "ts": "20261212133848"
+            },
+            "full_photo": [
+                {
+                    "wiki": "Character Firefly • Afterflare Splash Art.png",
+                    "ts": "20261212134006"
+                }
+            ]
         },
         "Ellen": {
             "name": "Ellen",
@@ -234,12 +250,12 @@
                     "release_date": null,
                     "photo": {
                         "wiki": "Character Ellen Icon.png",
-                        "ts": "20261027052825"
+                        "ts": "20261211120627"
                     },
                     "full_photo": [
                         {
                             "wiki": "Character Ellen Splash Art.png",
-                            "ts": "20261030060519"
+                            "ts": "20261211162142"
                         }
                     ]
                 }
@@ -251,12 +267,12 @@
             "is_released": false,
             "photo": {
                 "wiki": "Character Ellen Icon.png",
-                "ts": "20261027052825"
+                "ts": "20261211120627"
             },
             "full_photo": [
                 {
                     "wiki": "Character Ellen Splash Art.png",
-                    "ts": "20261030060519"
+                    "ts": "20261211162142"
                 }
             ]
         },
@@ -272,12 +288,12 @@
                     "release_date": null,
                     "photo": {
                         "wiki": "Character Astra Yao Icon.png",
-                        "ts": "20261030060347"
+                        "ts": "20261211120544"
                     },
                     "full_photo": [
                         {
                             "wiki": "Character Astra Yao Splash Art.png",
-                            "ts": "20261030060435"
+                            "ts": "20261211162126"
                         }
                     ]
                 }
@@ -289,12 +305,12 @@
             "is_released": false,
             "photo": {
                 "wiki": "Character Astra Yao Icon.png",
-                "ts": "20261030060347"
+                "ts": "20261211120544"
             },
             "full_photo": [
                 {
                     "wiki": "Character Astra Yao Splash Art.png",
-                    "ts": "20261030060435"
+                    "ts": "20261211162126"
                 }
             ]
         },
@@ -3037,8 +3053,8 @@
                     "release_version": "5.0",
                     "release_date": null,
                     "photo": {
-                        "wiki": "Character Trailblazer (Destruction) Icon.png",
-                        "ts": "20240326135926"
+                        "wiki": "Character Trailblazer (Finality) Icon.png",
+                        "ts": "20261212182629"
                     },
                     "full_photo": []
                 }
