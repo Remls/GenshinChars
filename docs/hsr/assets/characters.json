@@ -1,6 +1,6 @@
 {
-    "version": "d28b113",
-    "last_updated": "2026-12-13T02:29:21.419020Z",
+    "version": "f64fa65",
+    "last_updated": "2026-12-13T02:44:16.483583Z",
     "characters": {
         "Castorice SP": {
             "name": "Castorice SP",
@@ -78,8 +78,14 @@
                     "combat_type": null,
                     "release_version": "5.3",
                     "release_date": null,
-                    "photo": null,
-                    "full_photo": []
+                    "photo": {
+                        "local": "xuan_quan.png"
+                    },
+                    "full_photo": [
+                        {
+                            "local": "xuan_quan.png"
+                        }
+                    ]
                 }
             ],
             "gender": "Female",
@@ -87,8 +93,14 @@
             "release_version": "5.3",
             "release_date": null,
             "is_released": false,
-            "photo": null,
-            "full_photo": []
+            "photo": {
+                "local": "xuan_quan.png"
+            },
+            "full_photo": [
+                {
+                    "local": "xuan_quan.png"
+                }
+            ]
         },
         "Dan Heng SP3": {
             "name": "Dan Heng SP3",
@@ -122,8 +134,14 @@
                     "combat_type": null,
                     "release_version": "5.2",
                     "release_date": null,
-                    "photo": null,
-                    "full_photo": []
+                    "photo": {
+                        "local": "obsidian.png"
+                    },
+                    "full_photo": [
+                        {
+                            "local": "obsidian.png"
+                        }
+                    ]
                 }
             ],
             "gender": "Female",
@@ -131,8 +149,14 @@
             "release_version": "5.2",
             "release_date": null,
             "is_released": false,
-            "photo": null,
-            "full_photo": []
+            "photo": {
+                "local": "obsidian.png"
+            },
+            "full_photo": [
+                {
+                    "local": "obsidian.png"
+                }
+            ]
         },
         "Kafka SP": {
             "name": "Kafka SP",
@@ -144,8 +168,14 @@
                     "combat_type": null,
                     "release_version": "5.2",
                     "release_date": null,
-                    "photo": null,
-                    "full_photo": []
+                    "photo": {
+                        "local": "kafka_sp.png"
+                    },
+                    "full_photo": [
+                        {
+                            "local": "kafka_sp.png"
+                        }
+                    ]
                 }
             ],
             "gender": "Female",
@@ -153,8 +183,14 @@
             "release_version": "5.2",
             "release_date": null,
             "is_released": false,
-            "photo": null,
-            "full_photo": []
+            "photo": {
+                "local": "kafka_sp.png"
+            },
+            "full_photo": [
+                {
+                    "local": "kafka_sp.png"
+                }
+            ]
         },
         "Berta III": {
             "name": "Berta III",
@@ -166,8 +202,14 @@
                     "combat_type": null,
                     "release_version": "5.1",
                     "release_date": null,
-                    "photo": null,
-                    "full_photo": []
+                    "photo": {
+                        "local": "berta_iii.png"
+                    },
+                    "full_photo": [
+                        {
+                            "local": "berta_iii.png"
+                        }
+                    ]
                 }
             ],
             "gender": "Female",
@@ -175,8 +217,14 @@
             "release_version": "5.1",
             "release_date": null,
             "is_released": false,
-            "photo": null,
-            "full_photo": []
+            "photo": {
+                "local": "berta_iii.png"
+            },
+            "full_photo": [
+                {
+                    "local": "berta_iii.png"
+                }
+            ]
         },
         "Hearthlorn": {
             "name": "Hearthlorn",
