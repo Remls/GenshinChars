@@ -1,6 +1,6 @@
 {
-    "version": "86c863c",
-    "last_updated": "2026-11-06T07:05:24.293810Z",
+    "version": "8152b09",
+    "last_updated": "2026-12-13T11:00:00.418660Z",
     "domains": [
         {
             "name": "Cecilia Garden",
@@ -1515,6 +1515,19 @@
             ]
         },
         {
+            "name": "Blightmaw Ravager",
+            "location": "???",
+            "region": "Snezhnaya",
+            "type": "normal_bosses",
+            "rewards": [
+                "nb_ravagers_broken_horn"
+            ],
+            "image": null,
+            "link": null,
+            "boss": null,
+            "image_ts": null
+        },
+        {
             "name": "Confront Stormterror (Stormterror Dvalin)",
             "location": "Stormterror's Lair, Brightcrown Mountains",
             "region": "Mondstadt",
@@ -1767,14 +1780,14 @@
             "image_ts": "20260520070840"
         },
         {
-            "name": "??? (Metatron)",
+            "name": "??? (Matrix of Eternally Transcendent Algorithms)",
             "location": "???",
             "region": "Snezhnaya",
             "type": "weekly_bosses",
             "rewards": [
-                "wb_metatron_1",
-                "wb_metatron_2",
-                "wb_metatron_3"
+                "wb_effulgent_armor",
+                "wb_effulgent_crown",
+                "wb_effulgent_essence"
             ]
         }
     ],
@@ -1986,6 +1999,7 @@
                 "Gaming",
                 "Keqing",
                 "Ningguang",
+                "Qingping",
                 "Qiqi",
                 "Shenhe",
                 "Traveler (Geo)",
@@ -2004,6 +2018,7 @@
                 "Hu Tao",
                 "Kaedehara Kazuha",
                 "Lan Yan",
+                "Pingmo",
                 "Traveler (Geo)",
                 "Xiangling",
                 "Yaoyao",
@@ -3211,6 +3226,7 @@
             "name": "Vagabond's Cracked Armor",
             "type": "normal_bosses",
             "characters": [
+                "Qingping",
                 "Vesna"
             ],
             "image": "Item_Vagabond's_Cracked_Armor.png",
@@ -3231,6 +3247,15 @@
             "type": "normal_bosses",
             "characters": [
                 "Danica"
+            ],
+            "image": null,
+            "image_ts": null
+        },
+        "nb_ravagers_broken_horn": {
+            "name": "Ravager's Broken Horn",
+            "type": "normal_bosses",
+            "characters": [
+                "Pingmo"
             ],
             "image": null,
             "image_ts": null
@@ -3701,15 +3726,15 @@
             "image": "Item_Twisted_Withered_Branch.png",
             "image_ts": "20260520082135"
         },
-        "wb_metatron_1": {
-            "name": "???",
+        "wb_effulgent_armor": {
+            "name": "Effulgent Illusion's Armor",
             "type": "weekly_bosses",
             "characters": [],
             "image": null,
             "image_ts": null
         },
-        "wb_metatron_2": {
-            "name": "???",
+        "wb_effulgent_crown": {
+            "name": "Effulgent Illusion's Crown",
             "type": "weekly_bosses",
             "characters": [
                 "Anastasya"
@@ -3717,10 +3742,12 @@
             "image": null,
             "image_ts": null
         },
-        "wb_metatron_3": {
-            "name": "???",
+        "wb_effulgent_essence": {
+            "name": "Effulgent Illusion's Essence",
             "type": "weekly_bosses",
-            "characters": [],
+            "characters": [
+                "Pingmo"
+            ],
             "image": null,
             "image_ts": null
         }
@@ -3801,6 +3828,7 @@
                 "Lyney",
                 "Mika",
                 "Ningguang",
+                "Qingping",
                 "Rosaria",
                 "Tartaglia",
                 "Yelan"
@@ -3861,6 +3889,7 @@
                 "Diona",
                 "Fischl",
                 "Lohen",
+                "Pingmo",
                 "Traveler (Geo)"
             ],
             "image": "Item_Weathered_Arrowhead.png",
@@ -4204,6 +4233,7 @@
             "region": "Liyue",
             "characters": [
                 "Ningguang",
+                "Pingmo",
                 "Yun Jin",
                 "Zibai"
             ],
@@ -4259,6 +4289,7 @@
             "region": "Liyue",
             "characters": [
                 "Lan Yan",
+                "Qingping",
                 "Xianyun"
             ],
             "image": "Item_Clearwater_Jade.png",

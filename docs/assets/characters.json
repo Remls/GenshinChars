@@ -1,6 +1,6 @@
 {
-    "version": "d28b113",
-    "last_updated": "2026-12-13T02:29:13.711504Z",
+    "version": "8152b09",
+    "last_updated": "2026-12-13T10:59:56.034549Z",
     "characters": {
         "Pulcinella": {
             "name": "Pulcinella",
@@ -235,7 +235,7 @@
         "Qingping": {
             "name": "Qingping",
             "display_name": null,
-            "rarity": null,
+            "rarity": "4",
             "element": "Cryo",
             "arkhe": null,
             "weapon": "Catalyst",
@@ -277,7 +277,7 @@
         "Pingmo": {
             "name": "Pingmo",
             "display_name": null,
-            "rarity": null,
+            "rarity": "5",
             "element": "Hydro",
             "arkhe": null,
             "weapon": "Polearm",
