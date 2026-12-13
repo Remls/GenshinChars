@@ -204,9 +204,8 @@ document.addEventListener('alpine:init', () => {
         },
 
         pathIconHtml(path) {
-            const src = HSR_MISSING_PATH_ICONS.includes(path)
-                ? FALLBACK_PHOTO
-                : wikiFileUrl(`Path ${this.pathLabel(path)}.png`, HSR_WIKI_IMAGES)
+            const src = HSR_LOCAL_PATH_ICONS[path]
+                || wikiFileUrl(`Path ${this.pathLabel(path)}.png`, HSR_WIKI_IMAGES)
             return `<img src="${src}" class="region-icon" width="20" height="20" loading="lazy"`
                 + ` onerror="this.onerror=null;this.src='${FALLBACK_PHOTO}'">`
         },

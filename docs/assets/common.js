@@ -417,8 +417,8 @@ const HSR_WIKI = 'https://honkai-star-rail.fandom.com/wiki/'
 const HSR_WIKI_IMAGES = 'houkai-star-rail'
 // Data uses the short name. The wiki and the grid label use the full one
 const HSR_PATH_LABELS = { 'Hunt': 'The Hunt' }
-// The wiki has no path icon for these
-const HSR_MISSING_PATH_ICONS = ['Finality']
+// Path icons served locally instead of from the wiki
+const HSR_LOCAL_PATH_ICONS = { 'Finality': 'assets/images/path-finality.png' }
 
 // A chip stays a wiki link, so middle click, modifier click and long press still
 // reach the wiki. Only a plain left click is taken over.
@@ -466,7 +466,7 @@ const CHAR_SHEET_GAMES = {
         formKey: 'path',
         formLabels: HSR_PATH_LABELS,
         formIconWiki: 'Path {label}.png',
-        formIconMissing: HSR_MISSING_PATH_ICONS,
+        formIconLocalFiles: HSR_LOCAL_PATH_ICONS,
         fields: [
             { label: 'Path', from: 'form', key: 'path', labels: HSR_PATH_LABELS },
             { label: 'Combat Type', from: 'form', key: 'combat_type' },
@@ -749,7 +749,7 @@ document.addEventListener('alpine:init', () => {
             if (config.formIconLocal) {
                 return config.formIconLocal.replace('{label}', label)
             }
-            if ((config.formIconMissing || []).includes(value)) return FALLBACK_PHOTO
+            if (config.formIconLocalFiles?.[value]) return config.formIconLocalFiles[value]
             return wikiFileUrl(
                 config.formIconWiki.replace('{label}', label), config.wikiImages, 40
             )

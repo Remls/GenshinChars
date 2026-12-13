@@ -251,7 +251,9 @@ Filename conventions (after redirect resolution):
   (HSR), used by THUMBNAIL_IMAGE in `generator/template_replacements.py`
   (update each patch) and by the version picker banners on both character pages.
 - HSR: character icons `Character {name} Icon.png`; paths `Path {label}.png`
-  (full `The Hunt`; no Finality icon exists, local fallback); combat types
+  (full `The Hunt`). Finality uses the local
+  `docs/hsr/assets/images/path-finality.png`, keyed out of the wiki's 42px opaque
+  `Icon Path Finality Medium.png` via `HSR_LOCAL_PATH_ICONS`; combat types
   `Type {name}.png`; items and relic sets `Item {name}.png`; worlds
   `Icon {World}.png`; weekly boss thumbs `Echo of War - {name}.png`; Stagnant
   Shadow thumbs `Icon Enemy {boss}.png`, with the boss from the domain

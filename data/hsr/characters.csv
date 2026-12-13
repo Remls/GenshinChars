@@ -1,5 +1,5 @@
 name,display_name,rarity,path,combat_type,gender,world,release_version,release_date
-Trailblazer,Trailblazer (Destruction); Trailblazer (Preservation); Trailblazer (Harmony); Trailblazer (Remembrance); Trailblazer (Elation); Trailblazer (Finality),5,Destruction; Preservation; Harmony; Remembrance; Elation; Finality,Physical; Fire; Imaginary; Ice; Lightning; Imaginary,Either,Astral Express,1.0; 1.0; 2.2; 3.0; 4.2; 5.0,R; R; R; R; R; 
+Trailblazer,Trailblazer (Destruction); Trailblazer (Preservation); Trailblazer (Harmony); Trailblazer (Remembrance); Trailblazer (Elation); Trailblazer (Finality),5,Destruction; Preservation; Harmony; Remembrance; Elation; Finality,Physical; Fire; Imaginary; Ice; Lightning; Wind,Either,Astral Express,1.0; 1.0; 2.2; 3.0; 4.2; 5.0,R; R; R; R; R; 
 
 Acheron,,5,Nihility,Lightning,Female,Cosmic,2.1,R
 Aeon ★ Aha,Aha,5,Elation,Quantum,Female,Planarcadia,4.7,R
@@ -14,7 +14,7 @@ Astra Yao,,5,Harmony,Quantum,Female,Another World,4.8,
 Aventurine,,5,Preservation,Imaginary,Male,Sigonia-IV,2.1,2024-04-17
 Aventurine • Waveflair,Aventurine Waveflair,5,Elation,Quantum,Male,Sigonia-IV,4.5,2026-09-12
 Bailu,,5,Abundance,Lightning,Female,Xianzhou Alliance,1.0,R
-Berta III,,5,,,Female,,5.1,
+Berta III,,5,,,Female,Terra Innominata,5.1,
 Black Swan,,5,Nihility,Wind,Female,Cosmic,2.0,R
 Blade,,5,Destruction,Wind,Male,,1.2,R
 Boothill,,5,Hunt,Physical,Male,Cosmic,2.2,2024-05-29
@@ -43,6 +43,7 @@ Gepard,,5,Preservation,Ice,Male,Jarilo-VI,1.0,R
 Gilgamesh,,5,Destruction,Lightning,Male,Another World,4.4,2026-07-24
 Guinaifen,,4,Nihility,Fire,Female,Xianzhou Alliance,1.4,2023-10-27
 Hanya,,4,Harmony,Physical,Female,Xianzhou Alliance,1.5,2023-12-06
+Hearthlorn,,5,Harmony,Physical,Male,Terra Innominata,5.0,
 Herta,,4,Erudition,Ice,Female,Herta Space Station,1.0,R
 Himeko,,5,Erudition,Fire,Female,Astral Express,1.0,R
 Himeko • Nova,Himeko Nova,5,Erudition,Fire,Female,Astral Express,4.4,R
@@ -62,7 +63,6 @@ Luocha,,5,Abundance,Imaginary,Male,Xianzhou Alliance,1.1,2023-06-28
 Lynx,,4,Abundance,Quantum,Female,Jarilo-VI,1.3,2023-09-20
 March 7th,March 7th (Preservation); March 7th (Hunt),4,Preservation; Hunt,Ice; Imaginary,Female,Astral Express,1.0; 2.4,R; R
 March 7th SP2,,5,,,Female,Astral Express,5.4,
-Mikhail • Hearthlorn,,5,Harmony,Physical,Male,Penacony,5.0,
 Misha,,4,Destruction,Ice,Male,Penacony,2.0,R
 Mortenax Blade,,5,Nihility,Fire,Male,,4.3,R
 Moze,,4,Hunt,Lightning,Male,Xianzhou Alliance,2.5,R
@@ -95,7 +95,7 @@ Tingyun,,4,Harmony,Lightning,Female,Xianzhou Alliance,1.0,R
 Topaz & Numby,Topaz,5,Hunt,Fire,Female,,1.4,2023-10-27
 Tribbie,,5,Harmony,Quantum,Female,Amphoreus,3.1,R
 Welt,,5,Nihility,Imaginary,Male,Astral Express,1.0,R
-Xuanquan,,5,,,Female,Xianzhou Alliance,5.3,
+Xuan Quan,,5,,,Female,Xianzhou Alliance,5.3,
 Xueyi,,4,Destruction,Quantum,Female,Xianzhou Alliance,1.6,R
 Yanqing,,5,Hunt,Ice,Male,Xianzhou Alliance,1.0,R
 Yao Guang,,5,Elation,Physical,Female,Xianzhou Alliance,4.0,R
