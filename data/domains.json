@@ -745,6 +745,13 @@
             "rewards": ["nb_damaged_flint"]
         },
         {
+            "name": "Blightmaw Ravager",
+            "location": "???",
+            "region": "Snezhnaya",
+            "type": "normal_bosses",
+            "rewards": ["nb_ravagers_broken_horn"]
+        },
+        {
             "name": "Confront Stormterror (Stormterror Dvalin)",
             "location": "Stormterror's Lair, Brightcrown Mountains",
             "region": "Mondstadt",
@@ -843,11 +850,11 @@
             "rewards": ["wb_doctor_2_egg", "wb_doctor_2_sprout", "wb_doctor_2_branch"]
         },
         {
-            "name": "??? (Metatron)",
+            "name": "??? (Matrix of Eternally Transcendent Algorithms)",
             "location": "???",
             "region": "Snezhnaya",
             "type": "weekly_bosses",
-            "rewards": ["wb_metatron_1", "wb_metatron_2", "wb_metatron_3"]
+            "rewards": ["wb_effulgent_armor", "wb_effulgent_crown", "wb_effulgent_essence"]
         }
     ],
     "rewards": {
@@ -885,10 +892,10 @@
             "Albedo", "Dahlia", "Durin", "Fischl", "Kaeya", "Lisa", "Mika", "Rosaria", "Traveler (Anemo)", "Traveler (Geo)", "Venti"
         ]},
         "t_prosperity": {"name": "Prosperity", "type": "talent_upgrade_mats", "characters": [
-            "Gaming", "Keqing", "Ningguang", "Qiqi", "Shenhe", "Traveler (Geo)", "Xiao", "Yelan"
+            "Gaming", "Keqing", "Ningguang", "Qingping", "Qiqi", "Shenhe", "Traveler (Geo)", "Xiao", "Yelan"
         ]},
         "t_diligence": {"name": "Diligence", "type": "talent_upgrade_mats", "characters": [
-            "Chongyun", "Ganyu", "Hu Tao", "Kaedehara Kazuha", "Lan Yan", "Traveler (Geo)", "Xiangling", "Yaoyao", "Yun Jin"
+            "Chongyun", "Ganyu", "Hu Tao", "Kaedehara Kazuha", "Lan Yan", "Pingmo", "Traveler (Geo)", "Xiangling", "Yaoyao", "Yun Jin"
         ]},
         "t_gold": {"name": "Gold", "type": "talent_upgrade_mats", "characters": [
             "Baizhu", "Beidou", "Traveler (Geo)", "Xianyun", "Xingqiu", "Xinyan", "Yanfei", "Zhongli", "Zibai"
@@ -1145,13 +1152,16 @@
             "Alyosha", "Valeriy"
         ]},
         "nb_vagabonds_cracked_armor": {"name": "Vagabond's Cracked Armor", "type": "normal_bosses", "characters": [
-            "Vesna"
+            "Qingping", "Vesna"
         ]},
         "nb_stability_anchor": {"name": "Shattered Stability Anchor", "type": "normal_bosses", "characters": [
             "Anastasya", "Mitya"
         ]},
         "nb_damaged_flint": {"name": "Damaged Flint", "type": "normal_bosses", "characters": [
             "Danica"
+        ]},
+        "nb_ravagers_broken_horn": {"name": "Ravager's Broken Horn", "type": "normal_bosses", "characters": [
+            "Pingmo"
         ]},
         "wb_dvalin_plume": {"name": "Dvalin's Plume", "type": "weekly_bosses", "characters": [
             "Bennett", "Diluc", "Jean"
@@ -1279,11 +1289,13 @@
         "wb_doctor_2_branch": {"name": "Twisted Withered Branch", "type": "weekly_bosses", "characters": [
             "Danica", "Odette"
         ]},
-        "wb_metatron_1": {"name": "???", "type": "weekly_bosses", "characters": []},
-        "wb_metatron_2": {"name": "???", "type": "weekly_bosses", "characters": [
+        "wb_effulgent_armor": {"name": "Effulgent Illusion's Armor", "type": "weekly_bosses", "characters": []},
+        "wb_effulgent_crown": {"name": "Effulgent Illusion's Crown", "type": "weekly_bosses", "characters": [
             "Anastasya"
         ]},
-        "wb_metatron_3": {"name": "???", "type": "weekly_bosses", "characters": []}
+        "wb_effulgent_essence": {"name": "Effulgent Illusion's Essence", "type": "weekly_bosses", "characters": [
+            "Pingmo"
+        ]}
     },
     "common_enemy_drops": {
         "c_nectar": {"name": "Energy Nectar", "type": "common_enemy_drops", "enemies": ["Whopperflowers"], "characters": [
@@ -1296,7 +1308,7 @@
             "Beidou", "Bennett", "Kaedehara Kazuha", "Kaeya", "Prune", "Shikanoin Heizou", "Thoma", "Xinyan", "Yanfei"
         ]},
         "c_fatui_insignia": {"name": "Lieutenant's Insignia", "type": "common_enemy_drops", "enemies": ["Fatui Skirmishers", "Fatui Cicin Mages", "Fatui Pyro Agents"], "characters": [
-            "Arlecchino", "Diluc", "Lyney", "Mika", "Ningguang", "Rosaria", "Tartaglia", "Yelan"
+            "Arlecchino", "Diluc", "Lyney", "Mika", "Ningguang", "Qingping", "Rosaria", "Tartaglia", "Yelan"
         ]},
         "c_mask": {"name": "Ominous Mask", "type": "common_enemy_drops", "enemies": ["Hilichurls"], "characters": [
             "Chongyun", "Eula", "Jean", "Kujou Sara", "Noelle", "Razor", "Traveler", "Xingqiu", "Yun Jin"
@@ -1305,7 +1317,7 @@
             "Arataki Itto", "Columbina", "Gaming", "Lisa", "Venti", "Xiangling", "Xiao", "Yaoyao", "Zhongli"
         ]},
         "c_arrowhead": {"name": "Weathered Arrowhead", "type": "common_enemy_drops", "enemies": ["Hilichurl Shooters"], "characters": [
-            "Amber", "Collei", "Dahlia", "Diona", "Fischl", "Lohen", "Traveler (Geo)"
+            "Amber", "Collei", "Dahlia", "Diona", "Fischl", "Lohen", "Pingmo", "Traveler (Geo)"
         ]},
         "c_handguard": {"name": "Famed Handguard", "type": "common_enemy_drops", "enemies": ["Nobushi", "Kairagi"], "characters": [
             "Kamisato Ayaka", "Kamisato Ayato", "Raiden Shogun", "Traveler (Electro)", "Wanderer", "Yae Miko", "Yumemizuki Mizuki"
@@ -1382,7 +1394,7 @@
             "Hu Tao", "Xingqiu"
         ]},
         "s_glaze_lily": {"name": "Glaze Lily", "region": "Liyue", "characters": [
-            "Ningguang", "Yun Jin", "Zibai"
+            "Ningguang", "Pingmo", "Yun Jin", "Zibai"
         ]},
         "s_qingxin": {"name": "Qingxin", "region": "Liyue", "characters": [
             "Ganyu", "Shenhe", "Xiao"
@@ -1397,7 +1409,7 @@
             "Chongyun", "Keqing", "Zhongli"
         ]},
         "s_clearwater_jade": {"name": "Clearwater Jade", "region": "Liyue", "characters": [
-            "Lan Yan", "Xianyun"
+            "Lan Yan", "Qingping", "Xianyun"
         ]},
         "s_onikabuto": {"name": "Onikabuto", "region": "Inazuma", "characters": [
             "Arataki Itto", "Shikanoin Heizou"
