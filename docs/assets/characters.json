@@ -1,6 +1,6 @@
 {
-    "version": "d067d83",
-    "last_updated": "2026-12-10T18:37:27.431038Z",
+    "version": "d28b113",
+    "last_updated": "2026-12-13T02:29:13.711504Z",
     "characters": {
         "Pulcinella": {
             "name": "Pulcinella",
@@ -96,6 +96,48 @@
                 "9th of the Fatui Harbingers"
             ]
         },
+        "Ennaios": {
+            "name": "Ennaios",
+            "display_name": null,
+            "rarity": null,
+            "element": null,
+            "arkhe": null,
+            "weapon": "Bow",
+            "region": null,
+            "gender": "Male",
+            "birthday": null,
+            "release_version": null,
+            "release_date": null,
+            "forms": [
+                {
+                    "element": null,
+                    "weapon": "Bow",
+                    "arkhe": null,
+                    "display_name": null,
+                    "release_version": null,
+                    "release_date": null,
+                    "photo": {
+                        "local": "ennaios.png"
+                    },
+                    "full_photo": [
+                        {
+                            "local": "ennaios.png"
+                        }
+                    ]
+                }
+            ],
+            "photo": {
+                "local": "ennaios.png"
+            },
+            "full_photo": [
+                {
+                    "local": "ennaios.png"
+                }
+            ],
+            "is_released": false,
+            "is_outdated": false,
+            "notes": null
+        },
         "Dainsleif": {
             "name": "Dainsleif",
             "display_name": null,
@@ -190,13 +232,55 @@
             "is_outdated": false,
             "notes": null
         },
-        "Yunyan": {
-            "name": "Yunyan",
+        "Qingping": {
+            "name": "Qingping",
             "display_name": null,
-            "rarity": "5",
-            "element": null,
+            "rarity": null,
+            "element": "Cryo",
             "arkhe": null,
-            "weapon": null,
+            "weapon": "Catalyst",
+            "region": "Liyue",
+            "gender": null,
+            "birthday": null,
+            "release_version": "7.4",
+            "release_date": null,
+            "forms": [
+                {
+                    "element": "Cryo",
+                    "weapon": "Catalyst",
+                    "arkhe": null,
+                    "display_name": null,
+                    "release_version": "7.4",
+                    "release_date": null,
+                    "photo": {
+                        "local": "qingping.png"
+                    },
+                    "full_photo": [
+                        {
+                            "local": "qingping.png"
+                        }
+                    ]
+                }
+            ],
+            "photo": {
+                "local": "qingping.png"
+            },
+            "full_photo": [
+                {
+                    "local": "qingping.png"
+                }
+            ],
+            "is_released": false,
+            "is_outdated": false,
+            "notes": null
+        },
+        "Pingmo": {
+            "name": "Pingmo",
+            "display_name": null,
+            "rarity": null,
+            "element": "Hydro",
+            "arkhe": null,
+            "weapon": "Polearm",
             "region": "Liyue",
             "gender": "Female",
             "birthday": null,
@@ -204,18 +288,30 @@
             "release_date": null,
             "forms": [
                 {
-                    "element": null,
-                    "weapon": null,
+                    "element": "Hydro",
+                    "weapon": "Polearm",
                     "arkhe": null,
                     "display_name": null,
                     "release_version": "7.4",
                     "release_date": null,
-                    "photo": null,
-                    "full_photo": []
+                    "photo": {
+                        "local": "pingmo.png"
+                    },
+                    "full_photo": [
+                        {
+                            "local": "pingmo.png"
+                        }
+                    ]
                 }
             ],
-            "photo": null,
-            "full_photo": null,
+            "photo": {
+                "local": "pingmo.png"
+            },
+            "full_photo": [
+                {
+                    "local": "pingmo.png"
+                }
+            ],
             "is_released": false,
             "is_outdated": false,
             "notes": null

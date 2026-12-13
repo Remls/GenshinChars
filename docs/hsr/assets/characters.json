@@ -1,6 +1,6 @@
 {
-    "version": "517e125",
-    "last_updated": "2026-12-12T19:45:31.776984Z",
+    "version": "d28b113",
+    "last_updated": "2026-12-13T02:29:21.419020Z",
     "characters": {
         "Castorice SP": {
             "name": "Castorice SP",
@@ -68,8 +68,8 @@
             "photo": null,
             "full_photo": []
         },
-        "Xuanquan": {
-            "name": "Xuanquan",
+        "Xuan Quan": {
+            "name": "Xuan Quan",
             "display_name": null,
             "rarity": "5",
             "forms": [
@@ -171,15 +171,15 @@
                 }
             ],
             "gender": "Female",
-            "world": null,
+            "world": "Terra Innominata",
             "release_version": "5.1",
             "release_date": null,
             "is_released": false,
             "photo": null,
             "full_photo": []
         },
-        "Mikhail • Hearthlorn": {
-            "name": "Mikhail • Hearthlorn",
+        "Hearthlorn": {
+            "name": "Hearthlorn",
             "display_name": null,
             "rarity": "5",
             "forms": [
@@ -188,17 +188,33 @@
                     "combat_type": "Physical",
                     "release_version": "5.0",
                     "release_date": null,
-                    "photo": null,
-                    "full_photo": []
+                    "photo": {
+                        "wiki": "Character Hearthlorn Icon.png",
+                        "ts": "20261212182215"
+                    },
+                    "full_photo": [
+                        {
+                            "wiki": "Character Hearthlorn Introduction.png",
+                            "ts": "20261212051121"
+                        }
+                    ]
                 }
             ],
             "gender": "Male",
-            "world": "Penacony",
+            "world": "Terra Innominata",
             "release_version": "5.0",
             "release_date": null,
             "is_released": false,
-            "photo": null,
-            "full_photo": []
+            "photo": {
+                "wiki": "Character Hearthlorn Icon.png",
+                "ts": "20261212182215"
+            },
+            "full_photo": [
+                {
+                    "wiki": "Character Hearthlorn Introduction.png",
+                    "ts": "20261212051121"
+                }
+            ]
         },
         "Firefly • Afterflare": {
             "name": "Firefly • Afterflare",
@@ -3048,7 +3064,7 @@
                 },
                 {
                     "path": "Finality",
-                    "combat_type": "Imaginary",
+                    "combat_type": "Wind",
                     "display_name": "Trailblazer (Finality)",
                     "release_version": "5.0",
                     "release_date": null,
