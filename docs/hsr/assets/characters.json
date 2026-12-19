@@ -1,6 +1,6 @@
 {
-    "version": "f64fa65",
-    "last_updated": "2026-12-13T02:44:16.483583Z",
+    "version": "b12f198",
+    "last_updated": "2026-12-19T10:06:57.140463Z",
     "characters": {
         "Castorice SP": {
             "name": "Castorice SP",
@@ -242,8 +242,8 @@
                     },
                     "full_photo": [
                         {
-                            "wiki": "Character Hearthlorn Introduction.png",
-                            "ts": "20261212051121"
+                            "wiki": "Character Hearthlorn Splash Art.png",
+                            "ts": "20261213191223"
                         }
                     ]
                 }
@@ -259,8 +259,8 @@
             },
             "full_photo": [
                 {
-                    "wiki": "Character Hearthlorn Introduction.png",
-                    "ts": "20261212051121"
+                    "wiki": "Character Hearthlorn Splash Art.png",
+                    "ts": "20261213191223"
                 }
             ]
         },
@@ -281,7 +281,7 @@
                     "full_photo": [
                         {
                             "wiki": "Character Firefly • Afterflare Splash Art.png",
-                            "ts": "20261212134006"
+                            "ts": "20261213191306"
                         }
                     ]
                 }
@@ -298,7 +298,7 @@
             "full_photo": [
                 {
                     "wiki": "Character Firefly • Afterflare Splash Art.png",
-                    "ts": "20261212134006"
+                    "ts": "20261213191306"
                 }
             ]
         },
@@ -3120,7 +3120,16 @@
                         "wiki": "Character Trailblazer (Finality) Icon.png",
                         "ts": "20261212182629"
                     },
-                    "full_photo": []
+                    "full_photo": [
+                        {
+                            "wiki": "Character Trailblazer (F) Finality Splash Art.png",
+                            "ts": "20261213190759"
+                        },
+                        {
+                            "wiki": "Character Trailblazer (M) Finality Splash Art.png",
+                            "ts": "20261213190904"
+                        }
+                    ]
                 }
             ],
             "gender": "Either",

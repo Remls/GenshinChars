@@ -1,6 +1,6 @@
 {
-    "version": "8152b09",
-    "last_updated": "2026-12-13T11:00:00.418660Z",
+    "version": "b12f198",
+    "last_updated": "2026-12-19T10:06:55.169670Z",
     "domains": [
         {
             "name": "Cecilia Garden",
@@ -3248,8 +3248,8 @@
             "characters": [
                 "Danica"
             ],
-            "image": null,
-            "image_ts": null
+            "image": "Item_Damaged_Flint.png",
+            "image_ts": "20261214042634"
         },
         "nb_ravagers_broken_horn": {
             "name": "Ravager's Broken Horn",
@@ -3730,8 +3730,8 @@
             "name": "Effulgent Illusion's Armor",
             "type": "weekly_bosses",
             "characters": [],
-            "image": null,
-            "image_ts": null
+            "image": "Item_Effulgent_Illusion's_Armor.png",
+            "image_ts": "20261216055006"
         },
         "wb_effulgent_crown": {
             "name": "Effulgent Illusion's Crown",
@@ -3739,8 +3739,8 @@
             "characters": [
                 "Anastasya"
             ],
-            "image": null,
-            "image_ts": null
+            "image": "Item_Effulgent_Illusion's_Crown.png",
+            "image_ts": "20261216055020"
         },
         "wb_effulgent_essence": {
             "name": "Effulgent Illusion's Essence",
@@ -3748,8 +3748,8 @@
             "characters": [
                 "Pingmo"
             ],
-            "image": null,
-            "image_ts": null
+            "image": "Item_Effulgent_Illusion's_Essence.png",
+            "image_ts": "20261216055037"
         }
     },
     "common_enemy_drops": {

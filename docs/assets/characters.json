@@ -1,6 +1,6 @@
 {
-    "version": "8152b09",
-    "last_updated": "2026-12-13T10:59:56.034549Z",
+    "version": "b12f198",
+    "last_updated": "2026-12-19T10:06:51.037993Z",
     "characters": {
         "Pulcinella": {
             "name": "Pulcinella",
@@ -356,7 +356,7 @@
                     "local": "danica.png"
                 }
             ],
-            "is_released": false,
+            "is_released": true,
             "is_outdated": false,
             "notes": null
         },
@@ -400,7 +400,7 @@
                     "local": "anastasya.png"
                 }
             ],
-            "is_released": false,
+            "is_released": true,
             "is_outdated": false,
             "notes": null
         },
