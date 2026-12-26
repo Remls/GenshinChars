@@ -1,6 +1,6 @@
 {
-    "version": "b12f198",
-    "last_updated": "2026-12-19T10:06:57.140463Z",
+    "version": "221eb38",
+    "last_updated": "2026-12-26T11:02:41.119094Z",
     "characters": {
         "Castorice SP": {
             "name": "Castorice SP",
@@ -319,7 +319,7 @@
                     "full_photo": [
                         {
                             "wiki": "Character Ellen Splash Art.png",
-                            "ts": "20261211162142"
+                            "ts": "20261223024350"
                         }
                     ]
                 }
@@ -336,7 +336,7 @@
             "full_photo": [
                 {
                     "wiki": "Character Ellen Splash Art.png",
-                    "ts": "20261211162142"
+                    "ts": "20261223024350"
                 }
             ]
         },
@@ -357,7 +357,7 @@
                     "full_photo": [
                         {
                             "wiki": "Character Astra Yao Splash Art.png",
-                            "ts": "20261211162126"
+                            "ts": "20261223024435"
                         }
                     ]
                 }
@@ -374,7 +374,7 @@
             "full_photo": [
                 {
                     "wiki": "Character Astra Yao Splash Art.png",
-                    "ts": "20261211162126"
+                    "ts": "20261223024435"
                 }
             ]
         },
