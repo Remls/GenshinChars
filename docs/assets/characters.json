@@ -1,6 +1,6 @@
 {
-    "version": "b12f198",
-    "last_updated": "2026-12-19T10:06:51.037993Z",
+    "version": "e5a52f4",
+    "last_updated": "2026-12-27T04:43:19.580698Z",
     "characters": {
         "Pulcinella": {
             "name": "Pulcinella",
@@ -50,6 +50,36 @@
                 "5th of the Fatui Harbingers"
             ]
         },
+        "Poula": {
+            "name": "Poula",
+            "display_name": null,
+            "rarity": null,
+            "element": "Hydro",
+            "arkhe": null,
+            "weapon": "Bow",
+            "region": null,
+            "gender": null,
+            "birthday": null,
+            "release_version": null,
+            "release_date": null,
+            "forms": [
+                {
+                    "element": "Hydro",
+                    "weapon": "Bow",
+                    "arkhe": null,
+                    "display_name": null,
+                    "release_version": null,
+                    "release_date": null,
+                    "photo": null,
+                    "full_photo": []
+                }
+            ],
+            "photo": null,
+            "full_photo": null,
+            "is_released": false,
+            "is_outdated": false,
+            "notes": null
+        },
         "Pantalone": {
             "name": "Pantalone",
             "display_name": null,
@@ -95,6 +125,36 @@
             "notes": [
                 "9th of the Fatui Harbingers"
             ]
+        },
+        "K.K.": {
+            "name": "K.K.",
+            "display_name": null,
+            "rarity": null,
+            "element": "Dendro",
+            "arkhe": null,
+            "weapon": "Polearm",
+            "region": null,
+            "gender": null,
+            "birthday": null,
+            "release_version": null,
+            "release_date": null,
+            "forms": [
+                {
+                    "element": "Dendro",
+                    "weapon": "Polearm",
+                    "arkhe": null,
+                    "display_name": null,
+                    "release_version": null,
+                    "release_date": null,
+                    "photo": null,
+                    "full_photo": []
+                }
+            ],
+            "photo": null,
+            "full_photo": null,
+            "is_released": false,
+            "is_outdated": false,
+            "notes": null
         },
         "Ennaios": {
             "name": "Ennaios",
@@ -142,21 +202,21 @@
             "name": "Dainsleif",
             "display_name": null,
             "rarity": null,
-            "element": null,
+            "element": "Pyro",
             "arkhe": null,
             "weapon": "Sword",
             "region": "Khaenri'ah",
             "gender": "Male",
             "birthday": null,
-            "release_version": null,
+            "release_version": "7.8",
             "release_date": null,
             "forms": [
                 {
-                    "element": null,
+                    "element": "Pyro",
                     "weapon": "Sword",
                     "arkhe": null,
                     "display_name": null,
-                    "release_version": null,
+                    "release_version": "7.8",
                     "release_date": null,
                     "photo": {
                         "wiki": "Dainsleif Icon.png",
@@ -192,7 +252,7 @@
             "name": "Noy",
             "display_name": null,
             "rarity": null,
-            "element": null,
+            "element": "Anemo",
             "arkhe": null,
             "weapon": "Sword",
             "region": "Snezhnaya",
@@ -202,7 +262,7 @@
             "release_date": null,
             "forms": [
                 {
-                    "element": null,
+                    "element": "Anemo",
                     "weapon": "Sword",
                     "arkhe": null,
                     "display_name": null,
@@ -240,7 +300,7 @@
             "arkhe": null,
             "weapon": "Catalyst",
             "region": "Liyue",
-            "gender": null,
+            "gender": "Female",
             "birthday": null,
             "release_version": "7.4",
             "release_date": null,
@@ -253,7 +313,8 @@
                     "release_version": "7.4",
                     "release_date": null,
                     "photo": {
-                        "local": "qingping.png"
+                        "wiki": "Qingping Icon.png",
+                        "ts": "20261222104059"
                     },
                     "full_photo": [
                         {
@@ -263,7 +324,8 @@
                 }
             ],
             "photo": {
-                "local": "qingping.png"
+                "wiki": "Qingping Icon.png",
+                "ts": "20261222104059"
             },
             "full_photo": [
                 {
@@ -295,7 +357,8 @@
                     "release_version": "7.4",
                     "release_date": null,
                     "photo": {
-                        "local": "pingmo.png"
+                        "wiki": "Pingmo Icon.png",
+                        "ts": "20261222044131"
                     },
                     "full_photo": [
                         {
@@ -305,7 +368,8 @@
                 }
             ],
             "photo": {
-                "local": "pingmo.png"
+                "wiki": "Pingmo Icon.png",
+                "ts": "20261222044131"
             },
             "full_photo": [
                 {
@@ -342,7 +406,8 @@
                     },
                     "full_photo": [
                         {
-                            "local": "danica.png"
+                            "wiki": "Character Danica Full Wish.png",
+                            "ts": "20261216043208"
                         }
                     ]
                 }
@@ -353,7 +418,8 @@
             },
             "full_photo": [
                 {
-                    "local": "danica.png"
+                    "wiki": "Character Danica Full Wish.png",
+                    "ts": "20261216043208"
                 }
             ],
             "is_released": true,
@@ -386,7 +452,8 @@
                     },
                     "full_photo": [
                         {
-                            "local": "anastasya.png"
+                            "wiki": "Character Anastasya Full Wish.png",
+                            "ts": "20261216042303"
                         }
                     ]
                 }
@@ -397,7 +464,8 @@
             },
             "full_photo": [
                 {
-                    "local": "anastasya.png"
+                    "wiki": "Character Anastasya Full Wish.png",
+                    "ts": "20261216042303"
                 }
             ],
             "is_released": true,
@@ -6871,6 +6939,18 @@
             "display_version_number": "v7.6",
             "version_name": null,
             "release_date": "2027-04-21"
+        },
+        "7.7": {
+            "version_number": "7.7",
+            "display_version_number": "v7.7",
+            "version_name": null,
+            "release_date": "2027-06-02"
+        },
+        "7.8": {
+            "version_number": "7.8",
+            "display_version_number": "v7.8",
+            "version_name": null,
+            "release_date": "2027-07-14"
         }
     }
 }

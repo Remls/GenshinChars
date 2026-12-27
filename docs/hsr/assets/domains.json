@@ -1,6 +1,6 @@
 {
-    "version": "6a6c4ef",
-    "last_updated": "2026-11-15T05:56:08.165363Z",
+    "version": "e5a52f4",
+    "last_updated": "2026-12-27T04:43:27.095017Z",
     "domains": [
         {
             "name": "Bud of Abundance",
@@ -223,6 +223,28 @@
             "image_ts": "20260601110022"
         },
         {
+            "name": "Bud of Finality",
+            "location": "???",
+            "region": "Terra Innominata",
+            "type": "calyx_crimson",
+            "image": "Item Reversion Hourglass.png",
+            "rewards": [
+                "cr_reversion_hourglass"
+            ],
+            "image_ts": null
+        },
+        {
+            "name": "Bud of Harmony",
+            "location": "???",
+            "region": "Terra Innominata",
+            "type": "calyx_crimson",
+            "image": "Item Wide-Area Array.png",
+            "rewards": [
+                "cr_wide_area_array"
+            ],
+            "image_ts": null
+        },
+        {
             "name": "Path of Conflagration",
             "location": "Stargazer Navalia",
             "region": "The Xianzhou Luofu",
@@ -413,6 +435,29 @@
                 "cc_divine_querying_master_smith"
             ],
             "image_ts": "20260711223728"
+        },
+        {
+            "name": "Path of the Secret Actor",
+            "location": "Life Sciences Institute",
+            "region": "Astropolis",
+            "type": "cavern_of_corrosion",
+            "image": "Cavern of Corrosion - Path of the Secret Actor.png",
+            "rewards": [
+                "cc_dreamlit_actor",
+                "cc_the_edacious_heretic"
+            ],
+            "image_ts": "20260929211557"
+        },
+        {
+            "name": "???",
+            "location": "???",
+            "region": "Terra Innominata",
+            "type": "cavern_of_corrosion",
+            "rewards": [
+                "cc_loyal_dreamward_empressguard",
+                "cc_devil_hunter_who_kisses_sin"
+            ],
+            "image_ts": null
         },
         {
             "name": "Untoppled Walls",
@@ -637,6 +682,36 @@
                 "po_cosmic_life_sciences_institute"
             ],
             "image_ts": "20260725081629"
+        },
+        {
+            "name": "Dramatis Personae",
+            "location": "Divergent Universe",
+            "region": "Herta Space Station",
+            "type": "planar_ornament",
+            "image": "Enemy Paramount Bliss Inverted Illwish Archlotus.png",
+            "page": "Divergent Universe#Dramatis Personae",
+            "boss": [
+                "Paramount Bliss Inverted: Illwish Archlotus (Complete)"
+            ],
+            "rewards": [
+                "po_god_s_moment_of_joy",
+                "po_subspace_asc_center"
+            ],
+            "image_ts": "20260725082619"
+        },
+        {
+            "name": "???",
+            "location": "Divergent Universe",
+            "region": "Herta Space Station",
+            "type": "planar_ornament",
+            "boss": [
+                "???"
+            ],
+            "rewards": [
+                "po_terra_innominata_1",
+                "po_terra_innominata_2"
+            ],
+            "image_ts": null
         },
         {
             "name": "Shape of Blaze",
@@ -958,6 +1033,16 @@
             "image_ts": "20260601110141"
         },
         {
+            "name": "???",
+            "location": "???",
+            "region": "Terra Innominata",
+            "type": "stagnant_shadow",
+            "rewards": [
+                "ss_last_words"
+            ],
+            "image_ts": null
+        },
+        {
             "name": "Destruction's Beginning",
             "location": "Supply Zone",
             "region": "Herta Space Station",
@@ -1082,6 +1167,20 @@
                 "ew_high_hopes_of_the_falsely_enlightened"
             ],
             "image_ts": "20260715063123"
+        },
+        {
+            "name": "Moon of Indulgence",
+            "location": "Starfroster",
+            "region": "Planarcadia",
+            "type": "echo_of_war",
+            "image": "Echo of War - Moon of Indulgence.png",
+            "boss": [
+                "Divine Skull of Indulgence"
+            ],
+            "rewards": [
+                "ew_ravenous_baby_tooth"
+            ],
+            "image_ts": "20261111221648"
         }
     ],
     "rewards": {
@@ -1099,6 +1198,7 @@
             "name": "Radiant Prominence",
             "type": "stagnant_shadow",
             "characters": [
+                "Firefly • Afterflare",
                 "Himeko • Nova",
                 "Mortenax Blade",
                 "Sparxie",
@@ -1157,6 +1257,14 @@
                 "Rin Tohsaka"
             ],
             "image_ts": "20260601110034"
+        },
+        "ss_last_words": {
+            "name": "Last Words",
+            "type": "stagnant_shadow",
+            "characters": [
+                "Hearthlorn"
+            ],
+            "image_ts": null
         },
         "ss_shape_shifter_s_lightning_staff": {
             "name": "Shape Shifter's Lightning Staff",
@@ -1485,6 +1593,15 @@
             ],
             "image_ts": "20260601110022"
         },
+        "cr_reversion_hourglass": {
+            "name": "Reversion Hourglass",
+            "type": "calyx_crimson",
+            "characters": [
+                "Firefly • Afterflare",
+                "Trailblazer (Finality)"
+            ],
+            "image_ts": null
+        },
         "cr_stellaris_symphony": {
             "name": "Stellaris Symphony",
             "type": "calyx_crimson",
@@ -1511,6 +1628,14 @@
                 "Tribbie"
             ],
             "image_ts": "20240209012503"
+        },
+        "cr_wide_area_array": {
+            "name": "Wide-Area Array",
+            "type": "calyx_crimson",
+            "characters": [
+                "Hearthlorn"
+            ],
+            "image_ts": null
         },
         "cr_heart_of_phagousa": {
             "name": "Heart of Phagousa",
@@ -1769,6 +1894,34 @@
             "effect_4pc": "Increases the wearer's CRIT DMG dealt to enemy targets in the DEF reduction state by 28%. After the wearer inflicts the DEF reduction state on an enemy target, all allies gain \"Comburent\" for 2 turns. This effect cannot be stacked. DMG dealt by ally targets with \"Comburent\" increases by 15%. This effect can be triggered again after the wearer uses an attack.",
             "image_ts": "20260601030809"
         },
+        "cc_dreamlit_actor": {
+            "name": "Dreamlit Actor",
+            "type": "cavern_of_corrosion",
+            "effect": "Increases SPD by 6%.",
+            "effect_4pc": "When the wearer uses their Skill or Ultimate on one other ally target, increases the ability target's Elation by 16%, lasting for 3 turn(s). If the wearer has 10 or more points of Certified Banger, additionally increases all ally targets' CRIT DMG by 12%, lasting for 3 turn(s).",
+            "image_ts": "20260928024648"
+        },
+        "cc_the_edacious_heretic": {
+            "name": "The Edacious Heretic",
+            "type": "cavern_of_corrosion",
+            "effect": "Increases CRIT DMG by 16%.",
+            "effect_4pc": "Increases DMG dealt by the wearer's Basic ATK by 36%. When the wearer uses Basic ATK, increases the wearer's ATK by 20%, lasting for 2 turn(s).",
+            "image_ts": "20260928024627"
+        },
+        "cc_loyal_dreamward_empressguard": {
+            "name": "Loyal Dreamward Empressguard",
+            "type": "cavern_of_corrosion",
+            "effect": "Increases SPD by 6%.",
+            "effect_4pc": "The wearer's Contra-Break DMG ignores 15% of the enemy target's DEF. After the wearer deals Contra-Break DMG, Break Effect increases by 45% for 2 turn(s). This effect can trigger at most once per turn.",
+            "image_ts": null
+        },
+        "cc_devil_hunter_who_kisses_sin": {
+            "name": "Devil Hunter Who Kisses Sin",
+            "type": "cavern_of_corrosion",
+            "effect": "Increases CRIT Rate by 8%.",
+            "effect_4pc": "When entering combat, if the wearer has any Finality-type Innate Trace, the wearer's SPD increases by 8%, and all allies' CRIT DMG increases by 10%. During Finality Chorus, the CRIT DMG Boost provided by this effect to all allies increases to 18%.",
+            "image_ts": null
+        },
         "cc_champion_of_streetwise_boxing": {
             "name": "Champion of Streetwise Boxing",
             "type": "cavern_of_corrosion",
@@ -1998,6 +2151,16 @@
             ],
             "image_ts": "20260715063721"
         },
+        "ew_ravenous_baby_tooth": {
+            "name": "Ravenous Baby Tooth",
+            "type": "echo_of_war",
+            "characters": [
+                "Firefly • Afterflare",
+                "Hearthlorn",
+                "Trailblazer (Finality)"
+            ],
+            "image_ts": "20261111033824"
+        },
         "po_amphoreus_the_eternal_land": {
             "name": "Amphoreus, The Eternal Land",
             "type": "planar_ornament",
@@ -2057,6 +2220,30 @@
             "type": "planar_ornament",
             "effect": "Increases the wearer's CRIT Rate by 8%. When entering combat, if the wearer and another teammate are both Trailblaze Companions characters, increases the wearer's CRIT DMG by 32%.",
             "image_ts": "20260715024353"
+        },
+        "po_god_s_moment_of_joy": {
+            "name": "God's Moment of Joy",
+            "type": "planar_ornament",
+            "effect": "Increases the wearer's SPD by 6%. When the wearer's Elation stat reaches 40% or higher, advances the wearer's action by 40% immediately upon entering combat.",
+            "image_ts": "20261111033727"
+        },
+        "po_subspace_asc_center": {
+            "name": "Subspace ASC Center",
+            "type": "planar_ornament",
+            "effect": "Increases the wearer's SPD by 6%. When the wearer's SPD reaches 145 or higher, increases all allies' Break Effect by 18% after entering combat. This effect cannot stack.",
+            "image_ts": "20261111033737"
+        },
+        "po_terra_innominata_1": {
+            "name": "???",
+            "type": "planar_ornament",
+            "effect": "Increases the wearer's Break Effect by 40%. When the wearer's Break Effect is greater than or equal to 100%/160%, increases CRIT Rate by 8%/12%.",
+            "image_ts": null
+        },
+        "po_terra_innominata_2": {
+            "name": "???",
+            "type": "planar_ornament",
+            "effect": "Increases the wearer's ATK by 12%. When the wearer's ATK is equal to or higher than 2000/3000, increases the CRIT DMG dealt by the wearer's Contra-Time DMG by 24%/40%.",
+            "image_ts": null
         },
         "po_firmament_frontline_glamoth": {
             "name": "Firmament Frontline: Glamoth",
@@ -2223,6 +2410,7 @@
                 "Seele",
                 "Trailblazer (Destruction)",
                 "Trailblazer (Elation)",
+                "Trailblazer (Finality)",
                 "Trailblazer (Harmony)",
                 "Trailblazer (Preservation)",
                 "Trailblazer (Remembrance)",
@@ -2379,6 +2567,18 @@
                 "Yao Guang"
             ],
             "image_ts": "20260213133320"
+        },
+        "c_linkward": {
+            "name": "Linkward Vox-Blaster",
+            "type": "common_enemy_drops",
+            "enemies": [
+                "Nameless Sentinel"
+            ],
+            "characters": [
+                "Firefly • Afterflare",
+                "Hearthlorn"
+            ],
+            "image_ts": null
         }
     },
     "other_materials": {

@@ -1,6 +1,6 @@
 {
-    "version": "221eb38",
-    "last_updated": "2026-12-26T11:02:41.119094Z",
+    "version": "e5a52f4",
+    "last_updated": "2026-12-27T04:43:25.851954Z",
     "characters": {
         "Castorice SP": {
             "name": "Castorice SP",
@@ -311,7 +311,7 @@
                     "path": "Destruction",
                     "combat_type": "Ice",
                     "release_version": "4.8",
-                    "release_date": null,
+                    "release_date": "2026-12-23",
                     "photo": {
                         "wiki": "Character Ellen Icon.png",
                         "ts": "20261211120627"
@@ -327,8 +327,8 @@
             "gender": "Female",
             "world": "Another World",
             "release_version": "4.8",
-            "release_date": null,
-            "is_released": false,
+            "release_date": "2026-12-23",
+            "is_released": true,
             "photo": {
                 "wiki": "Character Ellen Icon.png",
                 "ts": "20261211120627"
@@ -349,7 +349,7 @@
                     "path": "Harmony",
                     "combat_type": "Quantum",
                     "release_version": "4.8",
-                    "release_date": null,
+                    "release_date": "2026-12-23",
                     "photo": {
                         "wiki": "Character Astra Yao Icon.png",
                         "ts": "20261211120544"
@@ -365,8 +365,8 @@
             "gender": "Female",
             "world": "Another World",
             "release_version": "4.8",
-            "release_date": null,
-            "is_released": false,
+            "release_date": "2026-12-23",
+            "is_released": true,
             "photo": {
                 "wiki": "Character Astra Yao Icon.png",
                 "ts": "20261211120544"

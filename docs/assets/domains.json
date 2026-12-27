@@ -1,6 +1,6 @@
 {
-    "version": "b12f198",
-    "last_updated": "2026-12-19T10:06:55.169670Z",
+    "version": "e5a52f4",
+    "last_updated": "2026-12-27T04:43:24.138233Z",
     "domains": [
         {
             "name": "Cecilia Garden",
@@ -871,14 +871,18 @@
             "image_ts": "20260812055630"
         },
         {
-            "name": "???",
-            "location": "???",
+            "name": "Shadow-Tarnished Scars",
+            "location": "Novokitezhgrad",
             "region": "Snezhnaya",
             "type": "artifacts",
             "rewards": [
-                "a_snezhnaya_1",
-                "a_snezhnaya_2"
-            ]
+                "a_epochal_advent",
+                "a_empyrean_sojourn"
+            ],
+            "image": null,
+            "link": "Shadow-Tarnished Scars",
+            "boss": null,
+            "image_ts": null
         },
         {
             "name": "Anemo Hypostasis",
@@ -1506,18 +1510,22 @@
             "image_ts": "20261104063219"
         },
         {
-            "name": "???",
-            "location": "???",
+            "name": "Chimeric Shellspinner",
+            "location": "Novokitezhgrad",
             "region": "Snezhnaya",
             "type": "normal_bosses",
             "rewards": [
                 "nb_damaged_flint"
-            ]
+            ],
+            "image": "Chimeric_Shellspinner_Icon.png",
+            "link": "Chimeric Shellspinner",
+            "boss": null,
+            "image_ts": "20261216052838"
         },
         {
             "name": "Blightmaw Ravager",
             "location": "???",
-            "region": "Snezhnaya",
+            "region": "Natlan",
             "type": "normal_bosses",
             "rewards": [
                 "nb_ravagers_broken_horn"
@@ -1780,15 +1788,22 @@
             "image_ts": "20260520070840"
         },
         {
-            "name": "??? (Matrix of Eternally Transcendent Algorithms)",
-            "location": "???",
+            "name": "Wandering Tide of the Loneborn (Matrix of Eternally Transcendent Algorithms)",
+            "location": "Zapolyarny Palace, Everfrozen Earth",
             "region": "Snezhnaya",
             "type": "weekly_bosses",
             "rewards": [
                 "wb_effulgent_armor",
                 "wb_effulgent_crown",
                 "wb_effulgent_essence"
-            ]
+            ],
+            "image": "Matrix_of_Eternally_Transcendent_Algorithms_Icon.png",
+            "link": "Wandering Tide of the Loneborn",
+            "boss": {
+                "name": "Matrix of Eternally Transcendent Algorithms",
+                "has_page": true
+            },
+            "image_ts": "20261216060219"
         }
     ],
     "rewards": {
@@ -2710,21 +2725,21 @@
             "image": "Item_Foundryman's_Conjecture.png",
             "image_ts": "20260812052633"
         },
-        "a_snezhnaya_1": {
-            "name": "???",
+        "a_epochal_advent": {
+            "name": "Epochal Advent",
             "type": "artifacts",
             "effect": "ATK +18%.",
-            "effect_4pc": "The equipping character gains 1 Starspark when they use an Elemental Skill, Elemental Burst, or perform a Normal Attack. Up to 2 Starsparks can be held at once. The equipping character gains Undying Radiance while holding at least 1 Starspark. This effect increases the CRIT Rate of their Cryo DMG by 20%, with an additional 20% CRIT Rate if that DMG is Stellar Glimmer reaction DMG. This effect remains active even when the equipping character is off-field. The equipping character loses 1 Starspark every 3s while on the field. Undying Radiance ends when all Starsparks are extinguished.",
-            "image": null,
-            "image_ts": null
+            "effect_4pc": "The equipping character gains 1 Starspark when they use an Elemental Skill, Elemental Burst, or perform a Normal Attack. Up to 2 Starsparks can be held at once. The equipping character gains Undying Radiance while holding at least 1 Starspark. This effect increases the CRIT Rate of their Cryo DMG by 20%, with an additional 20% CRIT Rate if that DMG is Stellar Glimmer reaction DMG. The equipping character loses 1 Starspark every 3s while on the field. Undying Radiance ends when all Starsparks are extinguished.",
+            "image": "Item_Blossom_of_Grace.png",
+            "image_ts": "20261217110411"
         },
-        "a_snezhnaya_2": {
-            "name": "???",
+        "a_empyrean_sojourn": {
+            "name": "Empyrean Sojourn",
             "type": "artifacts",
             "effect": "Energy Recharge +20%.",
-            "effect_4pc": "Increases the equipping character's Elemental Skill and Elemental Burst DMG by 25%. ???",
-            "image": null,
-            "image_ts": null
+            "effect_4pc": "Increases the equipping character's Elemental Skill and Elemental Burst DMG by 25%. This may gain completely new blessings once the Xiao Lanterns rise high in the sky once more...",
+            "image": "Item_Blossom_of_the_Ephemeral_Dawn.png",
+            "image_ts": "20261217103722"
         },
         "nb_hurricane_seed": {
             "name": "Hurricane Seed",
