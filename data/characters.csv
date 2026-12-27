@@ -21,7 +21,6 @@ Chongyun,,4,Cryo,,Claymore,Liyue,Male,09-07,1.0,R
 Clorinde,,5,Electro,Ousia,Sword,Fontaine,Female,09-20,4.7,R
 Collei,,4,Dendro,,Bow,Sumeru,Female,05-08,3.0,R
 Cyno,,5,Electro,,Polearm,Sumeru,Male,06-23,3.1,R
-Dainsleif,,,,,Sword,Khaenri'ah,Male,,,
 Dehya,,5,Pyro,,Claymore,Sumeru,Female,04-07,3.5,R
 Diluc,,5,Pyro,,Claymore,Mondstadt,Male,04-30,1.0,R
 Diona,,4,Cryo,,Bow,Mondstadt,Female,01-18,1.1,R
@@ -132,8 +131,11 @@ Valeriy,,4,Electro,,Sword,Snezhnaya,Male,03-24,7.2,R
 Danica,,5,Electro,,Claymore,Snezhnaya,Female,04-09,7.3,R
 Anastasya,,5,Cryo,,Bow,Snezhnaya,Female,12-22,7.3,R
 Pingmo,,5,Hydro,,Polearm,Liyue,Female,,7.4,
-Qingping,,4,Cryo,,Catalyst,Liyue,,,7.4,
-Noy,,,,,Sword,Snezhnaya,Male,,7.5,
+Qingping,,4,Cryo,,Catalyst,Liyue,Female,,7.4,
+Noy,,,Anemo,,Sword,Snezhnaya,Male,,7.5,
+Dainsleif,,,Pyro,,Sword,Khaenri'ah,Male,,7.8,
 Ennaios,,,,,Bow,,Male,,,
+K.K.,,,Dendro,,Polearm,,,,,
+Poula,,,Hydro,,Bow,,,,,
 Pulcinella,,,,,,Snezhnaya,Male,,,
 Pantalone,,,,,,Snezhnaya,Male,,,

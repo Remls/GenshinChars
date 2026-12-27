@@ -12,7 +12,7 @@ const HSR_COMBAT_TYPES = [
 const HSR_WORLDS = [
     'Astral Express', 'Herta Space Station', 'Jarilo-VI', 'Xianzhou Alliance',
     'Penacony', 'Amphoreus', 'Cosmic', 'Glamoth', 'Planarcadia', 'Pteruges-V',
-    'Punklorde', 'Sigonia-IV', 'Another World',
+    'Punklorde', 'Sigonia-IV', 'Terra Innominata', 'Another World',
 ]
 
 document.addEventListener('alpine:init', () => {

@@ -395,11 +395,11 @@
             "rewards": ["a_scarlet_proof", "a_heart_furnace"]
         },
         {
-            "name": "???",
-            "location": "???",
+            "name": "Shadow-Tarnished Scars",
+            "location": "Novokitezhgrad",
             "region": "Snezhnaya",
             "type": "artifacts",
-            "rewards": ["a_snezhnaya_1", "a_snezhnaya_2"]
+            "rewards": ["a_epochal_advent", "a_empyrean_sojourn"]
         },
         {
             "name": "Anemo Hypostasis",
@@ -738,8 +738,8 @@
             "rewards": ["nb_stability_anchor"]
         },
         {
-            "name": "???",
-            "location": "???",
+            "name": "Chimeric Shellspinner",
+            "location": "Novokitezhgrad",
             "region": "Snezhnaya",
             "type": "normal_bosses",
             "rewards": ["nb_damaged_flint"]
@@ -747,7 +747,7 @@
         {
             "name": "Blightmaw Ravager",
             "location": "???",
-            "region": "Snezhnaya",
+            "region": "Natlan",
             "type": "normal_bosses",
             "rewards": ["nb_ravagers_broken_horn"]
         },
@@ -850,8 +850,8 @@
             "rewards": ["wb_doctor_2_egg", "wb_doctor_2_sprout", "wb_doctor_2_branch"]
         },
         {
-            "name": "??? (Matrix of Eternally Transcendent Algorithms)",
-            "location": "???",
+            "name": "Wandering Tide of the Loneborn (Matrix of Eternally Transcendent Algorithms)",
+            "location": "Zapolyarny Palace, Everfrozen Earth",
             "region": "Snezhnaya",
             "type": "weekly_bosses",
             "rewards": ["wb_effulgent_armor", "wb_effulgent_crown", "wb_effulgent_essence"]
@@ -1008,8 +1008,8 @@
         "a_deep_shadow": {"name": "Disenchantment in Deep Shadow", "type": "artifacts", "effect": "ATK +18%.", "effect_4pc": "Increases Superconduct Reaction DMG by 80% and Stellar-Conduct Reaction DMG by 40%. When the wielder attacks opponents affected by Superconduct or Stellar-Conduct, this attack's CRIT Rate is increased by 16%."},
         "a_scarlet_proof": {"name": "Scarlet Proof", "type": "artifacts", "effect": "ATK +18%.", "effect_4pc": "Increases the equipping character's CRIT Rate by 16%, and their Stellar Swirl reaction DMG by 40%, for 10s after they trigger a Stellar Swirl reaction."},
         "a_heart_furnace": {"name": "Heart of the Furnace", "type": "artifacts", "effect": "ATK +18%.", "effect_4pc": "Increases the equipping character's ATK by 12% for 12s when they trigger a Stellar Glimmer reaction or deal Stellar Glimmer reaction DMG. Also increases Stellar Glimmer reaction DMG dealt by all nearby party members by 50%. The above effects can trigger even when the equipping character is not on the field, and the DMG bonus from multiple Artifact Sets with the same name do not stack."},
-        "a_snezhnaya_1": {"name": "???", "type": "artifacts", "effect": "ATK +18%.", "effect_4pc": "The equipping character gains 1 Starspark when they use an Elemental Skill, Elemental Burst, or perform a Normal Attack. Up to 2 Starsparks can be held at once. The equipping character gains Undying Radiance while holding at least 1 Starspark. This effect increases the CRIT Rate of their Cryo DMG by 20%, with an additional 20% CRIT Rate if that DMG is Stellar Glimmer reaction DMG. This effect remains active even when the equipping character is off-field. The equipping character loses 1 Starspark every 3s while on the field. Undying Radiance ends when all Starsparks are extinguished."},
-        "a_snezhnaya_2": {"name": "???", "type": "artifacts", "effect": "Energy Recharge +20%.", "effect_4pc": "Increases the equipping character's Elemental Skill and Elemental Burst DMG by 25%. ???"},
+        "a_epochal_advent": {"name": "Epochal Advent", "type": "artifacts", "effect": "ATK +18%.", "effect_4pc": "The equipping character gains 1 Starspark when they use an Elemental Skill, Elemental Burst, or perform a Normal Attack. Up to 2 Starsparks can be held at once. The equipping character gains Undying Radiance while holding at least 1 Starspark. This effect increases the CRIT Rate of their Cryo DMG by 20%, with an additional 20% CRIT Rate if that DMG is Stellar Glimmer reaction DMG. The equipping character loses 1 Starspark every 3s while on the field. Undying Radiance ends when all Starsparks are extinguished."},
+        "a_empyrean_sojourn": {"name": "Empyrean Sojourn", "type": "artifacts", "effect": "Energy Recharge +20%.", "effect_4pc": "Increases the equipping character's Elemental Skill and Elemental Burst DMG by 25%. This may gain completely new blessings once the Xiao Lanterns rise high in the sky once more..."},
         "nb_hurricane_seed": {"name": "Hurricane Seed", "type": "normal_bosses", "characters": [
             "Jean", "Sucrose", "Venti"
         ]},

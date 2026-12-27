@@ -161,6 +161,22 @@
             "rewards": ["cr_cosmic_sandpit"]
         },
         {
+            "name": "Bud of Finality",
+            "location": "???",
+            "region": "Terra Innominata",
+            "type": "calyx_crimson",
+            "image": "Item Reversion Hourglass.png",
+            "rewards": ["cr_reversion_hourglass"]
+        },
+        {
+            "name": "Bud of Harmony",
+            "location": "???",
+            "region": "Terra Innominata",
+            "type": "calyx_crimson",
+            "image": "Item Wide-Area Array.png",
+            "rewards": ["cr_wide_area_array"]
+        },
+        {
             "name": "Path of Conflagration",
             "location": "Stargazer Navalia",
             "region": "The Xianzhou Luofu",
@@ -287,6 +303,21 @@
             "type": "cavern_of_corrosion",
             "image": "Cavern of Corrosion - Path of Insight.png",
             "rewards": ["cc_as_navigator_isee_sees_it", "cc_divine_querying_master_smith"]
+        },
+        {
+            "name": "Path of the Secret Actor",
+            "location": "Life Sciences Institute",
+            "region": "Astropolis",
+            "type": "cavern_of_corrosion",
+            "image": "Cavern of Corrosion - Path of the Secret Actor.png",
+            "rewards": ["cc_dreamlit_actor", "cc_the_edacious_heretic"]
+        },
+        {
+            "name": "???",
+            "location": "???",
+            "region": "Terra Innominata",
+            "type": "cavern_of_corrosion",
+            "rewards": ["cc_loyal_dreamward_empressguard", "cc_devil_hunter_who_kisses_sin"]
         },
         {
             "name": "Untoppled Walls",
@@ -427,6 +458,24 @@
             "page": "Divergent Universe#Bugs Incoming",
             "boss": ["Harbinger of Death: Swarm Nightmare (Complete)"],
             "rewards": ["po_fallen_star_anchorage", "po_cosmic_life_sciences_institute"]
+        },
+        {
+            "name": "Dramatis Personae",
+            "location": "Divergent Universe",
+            "region": "Herta Space Station",
+            "type": "planar_ornament",
+            "image": "Enemy Paramount Bliss Inverted Illwish Archlotus.png",
+            "page": "Divergent Universe#Dramatis Personae",
+            "boss": ["Paramount Bliss Inverted: Illwish Archlotus (Complete)"],
+            "rewards": ["po_god_s_moment_of_joy", "po_subspace_asc_center"]
+        },
+        {
+            "name": "???",
+            "location": "Divergent Universe",
+            "region": "Herta Space Station",
+            "type": "planar_ornament",
+            "boss": ["???"],
+            "rewards": ["po_terra_innominata_1", "po_terra_innominata_2"]
         },
         {
             "name": "Shape of Blaze",
@@ -661,6 +710,13 @@
             "rewards": ["ss_sneering_harlequin"]
         },
         {
+            "name": "???",
+            "location": "???",
+            "region": "Terra Innominata",
+            "type": "stagnant_shadow",
+            "rewards": ["ss_last_words"]
+        },
+        {
             "name": "Destruction's Beginning",
             "location": "Supply Zone",
             "region": "Herta Space Station",
@@ -740,16 +796,26 @@
             "image": "Echo of War - The Comedy of Doom.png",
             "boss": ["Lord of Saṃvartasthāyi, Asat Pramad"],
             "rewards": ["ew_high_hopes_of_the_falsely_enlightened"]
+        },
+        {
+            "name": "Moon of Indulgence",
+            "location": "Starfroster",
+            "region": "Planarcadia",
+            "type": "echo_of_war",
+            "image": "Echo of War - Moon of Indulgence.png",
+            "boss": ["Divine Skull of Indulgence"],
+            "rewards": ["ew_ravenous_baby_tooth"]
         }
     ],
     "rewards": {
         "ss_nail_of_the_ape": {"name": "Nail of the Ape", "type": "stagnant_shadow", "characters": ["Fu Xuan", "Lynx", "Xueyi"]},
-        "ss_radiant_prominence": {"name": "Radiant Prominence", "type": "stagnant_shadow", "characters": ["Himeko • Nova", "Mortenax Blade", "Sparxie", "The Dahlia"]},
+        "ss_radiant_prominence": {"name": "Radiant Prominence", "type": "stagnant_shadow", "characters": ["Firefly • Afterflare", "Himeko • Nova", "Mortenax Blade", "Sparxie", "The Dahlia"]},
         "ss_endotherm_chitin": {"name": "Endotherm Chitin", "type": "stagnant_shadow", "characters": ["Asta", "Himeko", "Hook"]},
         "ss_ascendant_debris": {"name": "Ascendant Debris", "type": "stagnant_shadow", "characters": ["Black Swan", "Blade", "Huohuo"]},
         "ss_charred_bud_of_twilight": {"name": "Charred Bud of Twilight", "type": "stagnant_shadow", "characters": ["Cerydra", "Robin • Summeretto"]},
         "ss_invasive_clot": {"name": "Invasive Clot", "type": "stagnant_shadow", "characters": ["Dan Heng • Permansor Terrae", "Evanescia", "Hysilens", "Phainon", "Yao Guang"]},
         "ss_sneering_harlequin": {"name": "Sneering Harlequin", "type": "stagnant_shadow", "characters": ["Aeon ★ Aha", "Astra Yao", "Aventurine • Waveflair", "Rin Tohsaka"]},
+        "ss_last_words": {"name": "Last Words", "type": "stagnant_shadow", "characters": ["Hearthlorn"]},
         "ss_shape_shifter_s_lightning_staff": {"name": "Shape Shifter's Lightning Staff", "type": "stagnant_shadow", "characters": ["Acheron", "Jing Yuan", "Kafka"]},
         "ss_ipc_work_permit": {"name": "IPC Work Permit", "type": "stagnant_shadow", "characters": ["Boothill", "Robin", "Yunli"]},
         "ss_lightning_crown_of_the_past_shadow": {"name": "Lightning Crown of the Past Shadow", "type": "stagnant_shadow", "characters": ["Arlan", "Bailu", "Serval", "Tingyun"]},
@@ -781,8 +847,10 @@
         "cr_exquisite_colored_draft": {"name": "Exquisite Colored Draft", "type": "calyx_crimson", "characters": ["Anaxa", "Jade", "Rappa", "The Herta"]},
         "cr_key_of_wisdom": {"name": "Key of Wisdom", "type": "calyx_crimson", "characters": ["Argenti", "Herta", "Himeko", "Jing Yuan", "Qingque", "Serval"]},
         "cr_cosmic_sandpit": {"name": "Cosmic Sandpit", "type": "calyx_crimson", "characters": ["Himeko • Nova", "Rin Tohsaka"]},
+        "cr_reversion_hourglass": {"name": "Reversion Hourglass", "type": "calyx_crimson", "characters": ["Firefly • Afterflare", "Trailblazer (Finality)"]},
         "cr_stellaris_symphony": {"name": "Stellaris Symphony", "type": "calyx_crimson", "characters": ["Asta", "Astra Yao", "Bronya", "Hanya", "Ruan Mei", "Tingyun", "Yukong"]},
         "cr_heavenly_melody": {"name": "Heavenly Melody", "type": "calyx_crimson", "characters": ["Cerydra", "Robin", "Sparkle", "Sunday", "Trailblazer (Harmony)", "Tribbie"]},
+        "cr_wide_area_array": {"name": "Wide-Area Array", "type": "calyx_crimson", "characters": ["Hearthlorn"]},
         "cr_heart_of_phagousa": {"name": "Heart of Phagousa", "type": "calyx_crimson", "characters": ["Mortenax Blade"]},
         "cr_heaven_incinerator": {"name": "Heaven Incinerator", "type": "calyx_crimson", "characters": ["Acheron", "Black Swan", "Cipher", "Fugue", "Hysilens", "Jiaoqiu", "The Dahlia"]},
         "cr_obsidian_of_obsession": {"name": "Obsidian of Obsession", "type": "calyx_crimson", "characters": ["Guinaifen", "Kafka", "Luka", "Pela", "Sampo", "Silver Wolf", "Welt"]},
@@ -814,6 +882,10 @@
         "cc_band_of_sizzling_thunder": {"name": "Band of Sizzling Thunder", "type": "cavern_of_corrosion", "effect": "Increases Lightning DMG by 10%.", "effect_4pc": "When the wearer uses their Skill, increases the wearer's ATK by 20% for 1 turn(s)."},
         "cc_as_navigator_isee_sees_it": {"name": "As Navigator Isee Sees It", "type": "cavern_of_corrosion", "effect": "Increases ATK by 12%.", "effect_4pc": "When the wearer enters combat or uses Skill, the DMG dealt by their Skill and Ultimate increases by 18%, stacking up to 3 times. At the start of the wearer's turn or after using Ultimate, removes 1 stack of this effect."},
         "cc_divine_querying_master_smith": {"name": "Divine-Querying Master Smith", "type": "cavern_of_corrosion", "effect": "Increases Max HP by 12%.", "effect_4pc": "Increases the wearer's CRIT DMG dealt to enemy targets in the DEF reduction state by 28%. After the wearer inflicts the DEF reduction state on an enemy target, all allies gain \"Comburent\" for 2 turns. This effect cannot be stacked. DMG dealt by ally targets with \"Comburent\" increases by 15%. This effect can be triggered again after the wearer uses an attack."},
+        "cc_dreamlit_actor": {"name": "Dreamlit Actor", "type": "cavern_of_corrosion", "effect": "Increases SPD by 6%.", "effect_4pc": "When the wearer uses their Skill or Ultimate on one other ally target, increases the ability target's Elation by 16%, lasting for 3 turn(s). If the wearer has 10 or more points of Certified Banger, additionally increases all ally targets' CRIT DMG by 12%, lasting for 3 turn(s)."},
+        "cc_the_edacious_heretic": {"name": "The Edacious Heretic", "type": "cavern_of_corrosion", "effect": "Increases CRIT DMG by 16%.", "effect_4pc": "Increases DMG dealt by the wearer's Basic ATK by 36%. When the wearer uses Basic ATK, increases the wearer's ATK by 20%, lasting for 2 turn(s)."},
+        "cc_loyal_dreamward_empressguard": {"name": "Loyal Dreamward Empressguard", "type": "cavern_of_corrosion", "effect": "Increases SPD by 6%.", "effect_4pc": "The wearer's Contra-Break DMG ignores 15% of the enemy target's DEF. After the wearer deals Contra-Break DMG, Break Effect increases by 45% for 2 turn(s). This effect can trigger at most once per turn."},
+        "cc_devil_hunter_who_kisses_sin": {"name": "Devil Hunter Who Kisses Sin", "type": "cavern_of_corrosion", "effect": "Increases CRIT Rate by 8%.", "effect_4pc": "When entering combat, if the wearer has any Finality-type Innate Trace, the wearer's SPD increases by 8%, and all allies' CRIT DMG increases by 10%. During Finality Chorus, the CRIT DMG Boost provided by this effect to all allies increases to 18%."},
         "cc_champion_of_streetwise_boxing": {"name": "Champion of Streetwise Boxing", "type": "cavern_of_corrosion", "effect": "Increases Physical DMG by 10%.", "effect_4pc": "After the wearer attacks or is hit, their ATK increases by 5% for the rest of the battle. This effect can stack up to 5 time(s)."},
         "cc_thief_of_shooting_meteor": {"name": "Thief of Shooting Meteor", "type": "cavern_of_corrosion", "effect": "Increases Break Effect by 16%.", "effect_4pc": "Increases the wearer's Break Effect by 16%. After the wearer inflicts Weakness Break on an enemy, regenerates 3 Energy."},
         "cc_ever_glorious_magical_girl": {"name": "Ever-Glorious Magical Girl", "type": "cavern_of_corrosion", "effect": "Increases CRIT DMG by 16%.", "effect_4pc": "The Elation DMG dealt by the wearer and their memosprites ignores 10% of targets' DEF. For every 5 accumulated Punchline allies gain, the Elation DMG dealt additionally ignores 1% of targets' DEF, stacking up to 10 time(s)."},
@@ -833,6 +905,7 @@
         "ew_vanquished_flow_s_reticence": {"name": "Vanquished Flow's Reticence", "type": "echo_of_war", "characters": ["Ashveil", "Evanescia", "Himeko • Nova", "Mortenax Blade", "Silver Wolf LV.999", "Sparxie", "The Dahlia", "Trailblazer (Elation)", "Yao Guang"]},
         "ew_lost_echo_of_the_shared_wish": {"name": "Lost Echo of the Shared Wish", "type": "echo_of_war", "characters": ["Anaxa", "Boothill", "Firefly", "Hyacine", "Jade", "Rappa", "Sunday", "Tribbie"]},
         "ew_high_hopes_of_the_falsely_enlightened": {"name": "High Hopes of the Falsely Enlightened", "type": "echo_of_war", "characters": ["Aeon ★ Aha", "Aventurine • Waveflair", "Pearl", "Robin • Summeretto"]},
+        "ew_ravenous_baby_tooth": {"name": "Ravenous Baby Tooth", "type": "echo_of_war", "characters": ["Firefly • Afterflare", "Hearthlorn", "Trailblazer (Finality)"]},
         "po_amphoreus_the_eternal_land": {"name": "Amphoreus, The Eternal Land", "type": "planar_ornament", "effect": "Increases the wearer's CRIT Rate by 8%. While the wearer's memosprite is on the field, increases all allies' SPD by 8%. This effect cannot be stacked."},
         "po_arcadia_of_woven_dreams": {"name": "Arcadia of Woven Dreams", "type": "planar_ornament", "effect": "When there are currently more or less than 4 ally targets in battle, each additional/missing ally target increases the wearer and their memosprite's DMG by 9%/12%, up to a maximum of 4/3 stacks."},
         "po_belobog_of_the_architects": {"name": "Belobog of the Architects", "type": "planar_ornament", "effect": "Increases the wearer's DEF by 15%. When the wearer's Effect Hit Rate is 50% or higher, the wearer gains an extra 15% DEF."},
@@ -843,6 +916,10 @@
         "po_cosmic_life_sciences_institute": {"name": "Cosmic Life Sciences Institute", "type": "planar_ornament", "effect": "When entering combat, if the wearer's Max Energy is greater than or equal to 200, for every 1 excess point, increases the wearer's DMG dealt by 0.2%, up to a max increase of 32%."},
         "po_duran_dynasty_of_running_wolves": {"name": "Duran, Dynasty of Running Wolves", "type": "planar_ornament", "effect": "When an ally uses follow-up attacks, the wearer gains 1 stack of Merit, stacking up to 5 time(s). Each stack of Merit increases the DMG dealt by the wearer's follow-up attacks by 5%. When there are 5 stacks, additionally increases the wearer's CRIT DMG by 25%."},
         "po_fallen_star_anchorage": {"name": "Fallen Star Anchorage", "type": "planar_ornament", "effect": "Increases the wearer's CRIT Rate by 8%. When entering combat, if the wearer and another teammate are both Trailblaze Companions characters, increases the wearer's CRIT DMG by 32%."},
+        "po_god_s_moment_of_joy": {"name": "God's Moment of Joy", "type": "planar_ornament", "effect": "Increases the wearer's SPD by 6%. When the wearer's Elation stat reaches 40% or higher, advances the wearer's action by 40% immediately upon entering combat."},
+        "po_subspace_asc_center": {"name": "Subspace ASC Center", "type": "planar_ornament", "effect": "Increases the wearer's SPD by 6%. When the wearer's SPD reaches 145 or higher, increases all allies' Break Effect by 18% after entering combat. This effect cannot stack."},
+        "po_terra_innominata_1": {"name": "???", "type": "planar_ornament", "effect": "Increases the wearer's Break Effect by 40%. When the wearer's Break Effect is greater than or equal to 100%/160%, increases CRIT Rate by 8%/12%."},
+        "po_terra_innominata_2": {"name": "???", "type": "planar_ornament", "effect": "Increases the wearer's ATK by 12%. When the wearer's ATK is equal to or higher than 2000/3000, increases the CRIT DMG dealt by the wearer's Contra-Time DMG by 24%/40%."},
         "po_firmament_frontline_glamoth": {"name": "Firmament Frontline: Glamoth", "type": "planar_ornament", "effect": "Increases the wearer's ATK by 12%. When the wearer's SPD is equal to or higher than 135/160, the wearer deals 12%/18% more DMG.", "image": "Item Firmament Frontline Glamoth.png"},
         "po_fleet_of_the_ageless": {"name": "Fleet of the Ageless", "type": "planar_ornament", "effect": "Increases the wearer's Max HP by 12%. When the wearer's SPD reaches 120 or higher, all allies' ATK increases by 8%."},
         "po_forge_of_the_kalpagni_lantern": {"name": "Forge of the Kalpagni Lantern", "type": "planar_ornament", "effect": "Increases the wearer's SPD by 6%. When the wearer hits an enemy target that has Fire Weakness, the wearer's Break Effect increases by 40%, lasting for 1 turn(s)."},
@@ -865,7 +942,7 @@
     "common_enemy_drops": {
         "c_ancient": {"name": "Ancient Engine", "type": "common_enemy_drops", "enemies": ["Automaton"], "characters": ["Clara", "Hook", "Luka", "Natasha", "Sampo", "Silver Wolf"]},
         "c_artifex": {"name": "Artifex's Gyreheart", "type": "common_enemy_drops", "enemies": ["Entranced Ingenia"], "characters": ["Feixiao", "Fu Xuan", "Guinaifen", "Hanya", "Luocha", "Moze", "Sushang", "Yukong", "Yunli"]},
-        "c_antimatter": {"name": "Conqueror's Will", "type": "common_enemy_drops", "enemies": ["Antimatter Legion"], "characters": ["Dr. Ratio", "Ellen", "Kafka", "March 7th (Hunt)", "March 7th (Preservation)", "Qingque", "Rin Tohsaka", "Saber", "Seele", "Trailblazer (Destruction)", "Trailblazer (Elation)", "Trailblazer (Harmony)", "Trailblazer (Preservation)", "Trailblazer (Remembrance)", "Yanqing"]},
+        "c_antimatter": {"name": "Conqueror's Will", "type": "common_enemy_drops", "enemies": ["Antimatter Legion"], "characters": ["Dr. Ratio", "Ellen", "Kafka", "March 7th (Hunt)", "March 7th (Preservation)", "Qingque", "Rin Tohsaka", "Saber", "Seele", "Trailblazer (Destruction)", "Trailblazer (Elation)", "Trailblazer (Finality)", "Trailblazer (Harmony)", "Trailblazer (Preservation)", "Trailblazer (Remembrance)", "Yanqing"]},
         "c_core": {"name": "Squirming Core", "type": "common_enemy_drops", "enemies": ["Fragmentum Monsters"], "characters": ["Archer", "Argenti", "Arlan", "Astra Yao", "Bailu", "Black Swan", "Dan Heng", "Gilgamesh", "Herta", "Himeko", "Lynx", "Pela", "The Herta", "Xueyi"]},
         "c_immortal": {"name": "Immortal Lumintwig", "type": "common_enemy_drops", "enemies": ["Abominations of Abundance"], "characters": ["Blade", "Dan Heng • Imbibitor Lunae", "Fugue", "Huohuo", "Jiaoqiu", "Jing Yuan", "Jingliu", "Lingsha", "Ruan Mei", "Tingyun"]},
         "c_silvermane": {"name": "Silvermane Medal", "type": "common_enemy_drops", "enemies": ["Everwinter Shadewalker", "Incineration Shadewalker", "Silvermane Guards", "Vagrant"], "characters": ["Asta", "Bronya", "Gepard", "Serval", "Topaz & Numby", "Welt"]},
@@ -873,7 +950,8 @@
         "c_desires": {"name": "Shards of Desires", "type": "common_enemy_drops", "enemies": ["Memory Zone Meme"], "characters": ["Aventurine", "Aventurine • Waveflair", "Boothill", "Firefly", "Sparkle", "Sunday", "The Dahlia"]},
         "c_titankin": {"name": "Glory-Aspersed Torso", "type": "common_enemy_drops", "enemies": ["Titankin", "Crepuscular Beast"], "characters": ["Aglaea", "Cyrene", "Dan Heng • Permansor Terrae", "Hyacine", "Hysilens", "Mydei", "Tribbie"]},
         "c_black_tide": {"name": "Eternal Lament", "type": "common_enemy_drops", "enemies": ["Black Tide Creature"], "characters": ["Anaxa", "Castorice", "Cerydra", "Cipher", "Evernight", "Phainon"]},
-        "c_imagenated": {"name": "Lucid Awl", "type": "common_enemy_drops", "enemies": ["Imagenated Creature"], "characters": ["Aeon ★ Aha", "Ashveil", "Evanescia", "Himeko • Nova", "Mortenax Blade", "Pearl", "Silver Wolf LV.999", "Sparxie", "Yao Guang"]}
+        "c_imagenated": {"name": "Lucid Awl", "type": "common_enemy_drops", "enemies": ["Imagenated Creature"], "characters": ["Aeon ★ Aha", "Ashveil", "Evanescia", "Himeko • Nova", "Mortenax Blade", "Pearl", "Silver Wolf LV.999", "Sparxie", "Yao Guang"]},
+        "c_linkward": {"name": "Linkward Vox-Blaster", "type": "common_enemy_drops", "enemies": ["Nameless Sentinel"], "characters": ["Firefly • Afterflare", "Hearthlorn"]}
     },
     "other_materials": {
         "o_enigmatic_ectostella": {"name": "Enigmatic Ectostella", "type": "other_materials", "characters": ["Trailblazer"]}

@@ -4,7 +4,8 @@ const HSR_ENEMY_WIKI_ALT_NAMES = {
 }
 const HSR_DOMAIN_WORLDS = [
     'All', 'Herta Space Station', 'Jarilo-VI', 'The Xianzhou Luofu',
-    'Penacony', 'Amphoreus', 'Planarcadia',
+    'Penacony', 'Amphoreus', 'Planarcadia', 'Astropolis',
+    'Terra Innominata',
 ]
 
 document.addEventListener('alpine:init', () => {
@@ -243,6 +244,7 @@ document.addEventListener('alpine:init', () => {
         },
 
         wikiTitleLink(html, title) {
+            if (title.includes('???')) return html
             return `<a href="${this.wikiUrl(title)}">${html}</a>`
         },
 
@@ -250,7 +252,9 @@ document.addEventListener('alpine:init', () => {
         // scaled URLs when a Referer arrives, so the tags opt out of sending one
         thumbHtml(filename, cssClass = 'item-thumb', version = null) {
             const width = cssClass === 'domain-art' ? 120 : 40
-            const src = wikiFileUrl(filename, HSR_WIKI_IMAGES, width, version)
+            const src = filename && !filename.includes('???')
+                ? wikiFileUrl(filename, HSR_WIKI_IMAGES, width, version)
+                : FALLBACK_PHOTO
             return `<img src="${src}" class="${cssClass}" height="20" loading="lazy"`
                 + ` referrerpolicy="no-referrer"`
                 + ` onerror="this.onerror=null;this.src='${FALLBACK_PHOTO}'">`
@@ -310,7 +314,7 @@ document.addEventListener('alpine:init', () => {
         // and cavern art are illustrations, so the main table gives them a larger
         // square box, while search results and drop lists keep everything small
         domainLabelHtml(domain, suffix = '', large = false) {
-            const file = domain.image
+            const file = domain.image || ''
             const illustration = file.startsWith('Enemy') || file.startsWith('Cavern of Corrosion')
             const big = illustration && large
             const thumb = this.thumbHtml(file, big ? 'domain-art' : 'item-thumb', domain.image_ts)
